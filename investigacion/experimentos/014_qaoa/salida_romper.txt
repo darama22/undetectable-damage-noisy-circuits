@@ -1,0 +1,12 @@
+(1) Lema 2: 0/552 violaciones; máx D − cota = -1.51e-01
+(2) gratis > locales en 0/276 filas
+(3,4) qaoa_p1 heron k=5 δ=0.005: locales 2.956  gratis 0.080  gratis/δ 16.0  reducción 97 %
+(3,4) qaoa_p1 heron k=5 δ=0.01: locales 2.971  gratis 0.110  gratis/δ 11.0  reducción 96 %
+(3,4) qaoa_p1 heron k=5 δ=0.02: locales 3.000  gratis 0.170  gratis/δ 8.5  reducción 94 %
+(3,4) qaoa_p1 heron k=5 δ=0.05: locales 3.084  gratis 0.350  gratis/δ 7.0  reducción 89 %
+(3,4) qaoa_p3 heron k=13 δ=0.005: locales 2.900  gratis 0.153  gratis/δ 30.6  reducción 95 %
+(3,4) qaoa_p3 heron k=13 δ=0.01: locales 2.914  gratis 0.212  gratis/δ 21.2  reducción 93 %
+(3,4) qaoa_p3 heron k=13 δ=0.02: locales 2.943  gratis 0.279  gratis/δ 14.0  reducción 91 %
+(3,4) qaoa_p3 heron k=13 δ=0.05: locales 3.027  gratis 0.459  gratis/δ 9.2  reducción 85 %
+(5) qaoa_p1 heron k=3: mixto 0.150  canal general 0.153
+(5) qaoa_p1 heron k=5: mixto 0.170  canal general 0.184

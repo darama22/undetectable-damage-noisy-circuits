@@ -1,0 +1,3 @@
+{"semilla": 1, "k": 1, "mixto": 0.1089, "pureza": 1.0, "u_slsqp_10": 0.1089, "u_slsqp_25": 0.1089, "u_penal_10": 0.1089, "u_penal_25": 0.1089, "u_mejor": 0.1089, "cociente_u_mixto": 1.0} 129s
+{"semilla": 1, "k": 5, "mixto": 0.1365, "pureza": 0.4727, "u_slsqp_10": 0.1365, "u_slsqp_25": 0.1365, "u_penal_10": 0.1365, "u_penal_25": 0.1365, "u_mejor": 0.1365, "cociente_u_mixto": 1.0} 560s
+{"semilla": 1, "k": 10, "mixto": 0.1302, "pureza": 0.2853, "u_slsqp_10": 0.1302, "u_slsqp_25": 0.1302, "u_penal_10": 0.1302, "u_penal_25": 0.1302, "u_mejor": 0.1302, "cociente_u_mixto": 1.0} 782s

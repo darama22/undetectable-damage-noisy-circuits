@@ -1,0 +1,3 @@
+{"n": 4, "ruido": "local", "p": 0.1, "semilla": 401, "k": 1, "D_mixto": 0.08616305937874259, "seg": 1.2026188373565674, "incidencias": 0}
+{"n": 4, "ruido": "local", "p": 0.1, "semilla": 401, "k": 4, "D_mixto": 0.13901425550918822, "seg": 164.71267437934875, "incidencias": 0}
+{"n": 4, "ruido": "local", "p": 0.1, "semilla": 401, "k": 8, "D_mixto": 0.19827098580518157, "seg": 52.409435510635376, "incidencias": 2}

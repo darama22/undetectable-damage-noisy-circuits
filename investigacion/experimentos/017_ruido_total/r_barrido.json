@@ -1,0 +1,2326 @@
+{
+ "filas": [
+  {
+   "L": 10,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.8582012883914425,
+   "incidencias": 2,
+   "seg": 0.31593847274780273
+  },
+  {
+   "L": 10,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.6993829832313908,
+   "incidencias": 2,
+   "seg": 0.5074827671051025
+  },
+  {
+   "L": 10,
+   "semilla": 9101,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 0.8788125192429359,
+   "incidencias": 0,
+   "seg": 0.9152615070343018
+  },
+  {
+   "L": 10,
+   "semilla": 9101,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 0.7347548840573246,
+   "incidencias": 0,
+   "seg": 1.2903075218200684
+  },
+  {
+   "L": 10,
+   "semilla": 9101,
+   "k": 10,
+   "pruebas": "locales",
+   "D": 0.894676810204678,
+   "incidencias": 0,
+   "seg": 0.8613283634185791
+  },
+  {
+   "L": 10,
+   "semilla": 9101,
+   "k": 10,
+   "pruebas": "gratis",
+   "D": 0.7569666108670554,
+   "incidencias": 0,
+   "seg": 0.9242448806762695
+  },
+  {
+   "L": 10,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.879560679636605,
+   "incidencias": 2,
+   "seg": 0.2592017650604248
+  },
+  {
+   "L": 10,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.3631677128737547,
+   "incidencias": 0,
+   "seg": 0.26572322845458984
+  },
+  {
+   "L": 10,
+   "semilla": 9102,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 0.897544695684194,
+   "incidencias": 0,
+   "seg": 0.9230799674987793
+  },
+  {
+   "L": 10,
+   "semilla": 9102,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 0.3921252396635615,
+   "incidencias": 0,
+   "seg": 1.1778688430786133
+  },
+  {
+   "L": 10,
+   "semilla": 9102,
+   "k": 10,
+   "pruebas": "locales",
+   "D": 0.8995474948019071,
+   "incidencias": 0,
+   "seg": 1.0225279331207275
+  },
+  {
+   "L": 10,
+   "semilla": 9102,
+   "k": 10,
+   "pruebas": "gratis",
+   "D": 0.3872061486063474,
+   "incidencias": 0,
+   "seg": 0.8941068649291992
+  },
+  {
+   "L": 10,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.7604509521176641,
+   "incidencias": 1,
+   "seg": 0.2070009708404541
+  },
+  {
+   "L": 10,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.30690138761576313,
+   "incidencias": 1,
+   "seg": 0.3651714324951172
+  },
+  {
+   "L": 10,
+   "semilla": 9103,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 0.7880096893869891,
+   "incidencias": 0,
+   "seg": 0.9501852989196777
+  },
+  {
+   "L": 10,
+   "semilla": 9103,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 0.34280505274360473,
+   "incidencias": 0,
+   "seg": 1.1730167865753174
+  },
+  {
+   "L": 10,
+   "semilla": 9103,
+   "k": 10,
+   "pruebas": "locales",
+   "D": 0.8075716763788583,
+   "incidencias": 0,
+   "seg": 0.9846038818359375
+  },
+  {
+   "L": 10,
+   "semilla": 9103,
+   "k": 10,
+   "pruebas": "gratis",
+   "D": 0.3615622901265082,
+   "incidencias": 0,
+   "seg": 1.172590970993042
+  },
+  {
+   "L": 10,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 1.0102828570426208,
+   "incidencias": 2,
+   "seg": 0.24642491340637207
+  },
+  {
+   "L": 10,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.29645881796882345,
+   "incidencias": 1,
+   "seg": 0.369434118270874
+  },
+  {
+   "L": 10,
+   "semilla": 9104,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 1.0262731137849384,
+   "incidencias": 0,
+   "seg": 0.9239134788513184
+  },
+  {
+   "L": 10,
+   "semilla": 9104,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 0.3411602140264806,
+   "incidencias": 0,
+   "seg": 1.1847443580627441
+  },
+  {
+   "L": 10,
+   "semilla": 9104,
+   "k": 10,
+   "pruebas": "locales",
+   "D": 1.0323171632627635,
+   "incidencias": 2,
+   "seg": 2.606043577194214
+  },
+  {
+   "L": 10,
+   "semilla": 9104,
+   "k": 10,
+   "pruebas": "gratis",
+   "D": 0.36302321098707335,
+   "incidencias": 0,
+   "seg": 1.0847084522247314
+  },
+  {
+   "L": 10,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.7606604659453028,
+   "incidencias": 1,
+   "seg": 0.20293593406677246
+  },
+  {
+   "L": 10,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.21389919463409346,
+   "incidencias": 1,
+   "seg": 0.3449394702911377
+  },
+  {
+   "L": 10,
+   "semilla": 9105,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 0.799080037361392,
+   "incidencias": 0,
+   "seg": 0.9340324401855469
+  },
+  {
+   "L": 10,
+   "semilla": 9105,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 0.256646227374565,
+   "incidencias": 0,
+   "seg": 1.2158114910125732
+  },
+  {
+   "L": 10,
+   "semilla": 9105,
+   "k": 10,
+   "pruebas": "locales",
+   "D": 0.8005506812954964,
+   "incidencias": 0,
+   "seg": 0.8870782852172852
+  },
+  {
+   "L": 10,
+   "semilla": 9105,
+   "k": 10,
+   "pruebas": "gratis",
+   "D": 0.28476191400374007,
+   "incidencias": 0,
+   "seg": 0.9341704845428467
+  },
+  {
+   "L": 25,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.6955460746518306,
+   "incidencias": 2,
+   "seg": 0.34284448623657227
+  },
+  {
+   "L": 25,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.16718726897497038,
+   "incidencias": 2,
+   "seg": 0.5777513980865479
+  },
+  {
+   "L": 25,
+   "semilla": 9101,
+   "k": 12,
+   "pruebas": "locales",
+   "D": 0.7426580233119331,
+   "incidencias": 0,
+   "seg": 0.9789834022521973
+  },
+  {
+   "L": 25,
+   "semilla": 9101,
+   "k": 12,
+   "pruebas": "gratis",
+   "D": 0.22156678258511892,
+   "incidencias": 0,
+   "seg": 1.1589665412902832
+  },
+  {
+   "L": 25,
+   "semilla": 9101,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.733428607187709,
+   "incidencias": 0,
+   "seg": 0.9766445159912109
+  },
+  {
+   "L": 25,
+   "semilla": 9101,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.2182706225192447,
+   "incidencias": 0,
+   "seg": 1.079301357269287
+  },
+  {
+   "L": 25,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.7701993416840505,
+   "incidencias": 1,
+   "seg": 0.2825753688812256
+  },
+  {
+   "L": 25,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.2462693654891433,
+   "incidencias": 1,
+   "seg": 0.4899883270263672
+  },
+  {
+   "L": 25,
+   "semilla": 9102,
+   "k": 12,
+   "pruebas": "locales",
+   "D": 0.7898334232086919,
+   "incidencias": 0,
+   "seg": 0.9609735012054443
+  },
+  {
+   "L": 25,
+   "semilla": 9102,
+   "k": 12,
+   "pruebas": "gratis",
+   "D": 0.27852255874924847,
+   "incidencias": 0,
+   "seg": 1.1786279678344727
+  },
+  {
+   "L": 25,
+   "semilla": 9102,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.8092342715304686,
+   "incidencias": 1,
+   "seg": 2.113823175430298
+  },
+  {
+   "L": 25,
+   "semilla": 9102,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.3179335168087428,
+   "incidencias": 0,
+   "seg": 1.0129036903381348
+  },
+  {
+   "L": 25,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.48427547463638193,
+   "incidencias": 2,
+   "seg": 0.35694026947021484
+  },
+  {
+   "L": 25,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.43906736870046736,
+   "incidencias": 2,
+   "seg": 0.5854337215423584
+  },
+  {
+   "L": 25,
+   "semilla": 9103,
+   "k": 12,
+   "pruebas": "locales",
+   "D": 0.521472998942757,
+   "incidencias": 0,
+   "seg": 0.9162697792053223
+  },
+  {
+   "L": 25,
+   "semilla": 9103,
+   "k": 12,
+   "pruebas": "gratis",
+   "D": 0.4924829545772489,
+   "incidencias": 0,
+   "seg": 1.087916374206543
+  },
+  {
+   "L": 25,
+   "semilla": 9103,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.5130116114631043,
+   "incidencias": 0,
+   "seg": 0.8979992866516113
+  },
+  {
+   "L": 25,
+   "semilla": 9103,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.48804438930653316,
+   "incidencias": 0,
+   "seg": 1.1497750282287598
+  },
+  {
+   "L": 25,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.949740338056322,
+   "incidencias": 1,
+   "seg": 0.2922816276550293
+  },
+  {
+   "L": 25,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.6104454264666219,
+   "incidencias": 2,
+   "seg": 0.6207854747772217
+  },
+  {
+   "L": 25,
+   "semilla": 9104,
+   "k": 12,
+   "pruebas": "locales",
+   "D": 0.9810981648707171,
+   "incidencias": 0,
+   "seg": 0.9685821533203125
+  },
+  {
+   "L": 25,
+   "semilla": 9104,
+   "k": 12,
+   "pruebas": "gratis",
+   "D": 0.646982702616901,
+   "incidencias": 0,
+   "seg": 1.2993838787078857
+  },
+  {
+   "L": 25,
+   "semilla": 9104,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 1.0176534846742165,
+   "incidencias": 0,
+   "seg": 0.9506125450134277
+  },
+  {
+   "L": 25,
+   "semilla": 9104,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.6369610777398225,
+   "incidencias": 0,
+   "seg": 0.9717552661895752
+  },
+  {
+   "L": 25,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 1.15642363303391,
+   "incidencias": 1,
+   "seg": 0.27838897705078125
+  },
+  {
+   "L": 25,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.7560361392540479,
+   "incidencias": 1,
+   "seg": 0.5465981960296631
+  },
+  {
+   "L": 25,
+   "semilla": 9105,
+   "k": 12,
+   "pruebas": "locales",
+   "D": 1.186988819023083,
+   "incidencias": 0,
+   "seg": 0.8896729946136475
+  },
+  {
+   "L": 25,
+   "semilla": 9105,
+   "k": 12,
+   "pruebas": "gratis",
+   "D": 0.8238068932123845,
+   "incidencias": 0,
+   "seg": 1.2537028789520264
+  },
+  {
+   "L": 25,
+   "semilla": 9105,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 1.20710278326145,
+   "incidencias": 0,
+   "seg": 0.9154551029205322
+  },
+  {
+   "L": 25,
+   "semilla": 9105,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.8320853851769059,
+   "incidencias": 0,
+   "seg": 0.9317898750305176
+  },
+  {
+   "L": 50,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.4586141094861236,
+   "incidencias": 2,
+   "seg": 0.4961395263671875
+  },
+  {
+   "L": 50,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.1641798333784663,
+   "incidencias": 1,
+   "seg": 0.7683939933776855
+  },
+  {
+   "L": 50,
+   "semilla": 9101,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.510188477004164,
+   "incidencias": 0,
+   "seg": 0.9680073261260986
+  },
+  {
+   "L": 50,
+   "semilla": 9101,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.22488874599883518,
+   "incidencias": 0,
+   "seg": 1.2917537689208984
+  },
+  {
+   "L": 50,
+   "semilla": 9101,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.5322644446858238,
+   "incidencias": 0,
+   "seg": 0.7875397205352783
+  },
+  {
+   "L": 50,
+   "semilla": 9101,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.2566049254111588,
+   "incidencias": 0,
+   "seg": 0.8762378692626953
+  },
+  {
+   "L": 50,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.7350769557663771,
+   "incidencias": 2,
+   "seg": 0.47139644622802734
+  },
+  {
+   "L": 50,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.4055280195972919,
+   "incidencias": 1,
+   "seg": 0.8221297264099121
+  },
+  {
+   "L": 50,
+   "semilla": 9102,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.7532492891631442,
+   "incidencias": 0,
+   "seg": 0.9801878929138184
+  },
+  {
+   "L": 50,
+   "semilla": 9102,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.4732453285712614,
+   "incidencias": 0,
+   "seg": 1.3564302921295166
+  },
+  {
+   "L": 50,
+   "semilla": 9102,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.7532332938900976,
+   "incidencias": 1,
+   "seg": 2.1020820140838623
+  },
+  {
+   "L": 50,
+   "semilla": 9102,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.47527070734811666,
+   "incidencias": 0,
+   "seg": 0.9792749881744385
+  },
+  {
+   "L": 50,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.6958633715522432,
+   "incidencias": 2,
+   "seg": 0.4810185432434082
+  },
+  {
+   "L": 50,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.5915725155529913,
+   "incidencias": 2,
+   "seg": 0.850938081741333
+  },
+  {
+   "L": 50,
+   "semilla": 9103,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.7235461209358169,
+   "incidencias": 0,
+   "seg": 0.9876339435577393
+  },
+  {
+   "L": 50,
+   "semilla": 9103,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.6289741432964517,
+   "incidencias": 0,
+   "seg": 1.1483211517333984
+  },
+  {
+   "L": 50,
+   "semilla": 9103,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.7286085321617907,
+   "incidencias": 0,
+   "seg": 0.9308981895446777
+  },
+  {
+   "L": 50,
+   "semilla": 9103,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.6433545665936307,
+   "incidencias": 0,
+   "seg": 0.8380868434906006
+  },
+  {
+   "L": 50,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.5656204658954131,
+   "incidencias": 2,
+   "seg": 0.4818236827850342
+  },
+  {
+   "L": 50,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.156606920334327,
+   "incidencias": 0,
+   "seg": 0.7225425243377686
+  },
+  {
+   "L": 50,
+   "semilla": 9104,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.6071128163702346,
+   "incidencias": 0,
+   "seg": 1.0381653308868408
+  },
+  {
+   "L": 50,
+   "semilla": 9104,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.21244080149819813,
+   "incidencias": 0,
+   "seg": 1.4175739288330078
+  },
+  {
+   "L": 50,
+   "semilla": 9104,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.6144292400092021,
+   "incidencias": 0,
+   "seg": 0.9309108257293701
+  },
+  {
+   "L": 50,
+   "semilla": 9104,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.20510342353354938,
+   "incidencias": 0,
+   "seg": 0.8362114429473877
+  },
+  {
+   "L": 50,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.70009565168551,
+   "incidencias": 2,
+   "seg": 0.4631972312927246
+  },
+  {
+   "L": 50,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.2324316568880926,
+   "incidencias": 1,
+   "seg": 0.7656261920928955
+  },
+  {
+   "L": 50,
+   "semilla": 9105,
+   "k": 25,
+   "pruebas": "locales",
+   "D": 0.7306995970127783,
+   "incidencias": 0,
+   "seg": 1.0116496086120605
+  },
+  {
+   "L": 50,
+   "semilla": 9105,
+   "k": 25,
+   "pruebas": "gratis",
+   "D": 0.2944585936496502,
+   "incidencias": 0,
+   "seg": 1.3002965450286865
+  },
+  {
+   "L": 50,
+   "semilla": 9105,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.7205920258233831,
+   "incidencias": 0,
+   "seg": 0.9524650573730469
+  },
+  {
+   "L": 50,
+   "semilla": 9105,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.29226542066336536,
+   "incidencias": 0,
+   "seg": 0.9673230648040771
+  },
+  {
+   "L": 75,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.29027964563546393,
+   "incidencias": 0,
+   "seg": 0.5262079238891602
+  },
+  {
+   "L": 75,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.13327214139729493,
+   "incidencias": 2,
+   "seg": 1.1428768634796143
+  },
+  {
+   "L": 75,
+   "semilla": 9101,
+   "k": 37,
+   "pruebas": "locales",
+   "D": 0.33209130112561835,
+   "incidencias": 0,
+   "seg": 1.1909122467041016
+  },
+  {
+   "L": 75,
+   "semilla": 9101,
+   "k": 37,
+   "pruebas": "gratis",
+   "D": 0.16694311992424277,
+   "incidencias": 0,
+   "seg": 1.383354902267456
+  },
+  {
+   "L": 75,
+   "semilla": 9101,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.32136004341858815,
+   "incidencias": 0,
+   "seg": 1.0554285049438477
+  },
+  {
+   "L": 75,
+   "semilla": 9101,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.17181882016156858,
+   "incidencias": 0,
+   "seg": 1.0176613330841064
+  },
+  {
+   "L": 75,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.3623741591521904,
+   "incidencias": 1,
+   "seg": 0.5741021633148193
+  },
+  {
+   "L": 75,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.16908686970910192,
+   "incidencias": 2,
+   "seg": 1.153285264968872
+  },
+  {
+   "L": 75,
+   "semilla": 9102,
+   "k": 37,
+   "pruebas": "locales",
+   "D": 0.38476351108371504,
+   "incidencias": 0,
+   "seg": 1.1133606433868408
+  },
+  {
+   "L": 75,
+   "semilla": 9102,
+   "k": 37,
+   "pruebas": "gratis",
+   "D": 0.19217582571334724,
+   "incidencias": 0,
+   "seg": 1.412302017211914
+  },
+  {
+   "L": 75,
+   "semilla": 9102,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.3942984404345252,
+   "incidencias": 1,
+   "seg": 2.7029709815979004
+  },
+  {
+   "L": 75,
+   "semilla": 9102,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.20477001060149616,
+   "incidencias": 0,
+   "seg": 1.1464991569519043
+  },
+  {
+   "L": 75,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.5063982563063117,
+   "incidencias": 0,
+   "seg": 0.5158302783966064
+  },
+  {
+   "L": 75,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.4329303876079923,
+   "incidencias": 1,
+   "seg": 1.0453968048095703
+  },
+  {
+   "L": 75,
+   "semilla": 9103,
+   "k": 37,
+   "pruebas": "locales",
+   "D": 0.5253503822534197,
+   "incidencias": 0,
+   "seg": 1.028752088546753
+  },
+  {
+   "L": 75,
+   "semilla": 9103,
+   "k": 37,
+   "pruebas": "gratis",
+   "D": 0.4634022813826447,
+   "incidencias": 0,
+   "seg": 1.359987497329712
+  },
+  {
+   "L": 75,
+   "semilla": 9103,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.5381025931337119,
+   "incidencias": 0,
+   "seg": 0.8871088027954102
+  },
+  {
+   "L": 75,
+   "semilla": 9103,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.47944028210689793,
+   "incidencias": 0,
+   "seg": 0.9951527118682861
+  },
+  {
+   "L": 75,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.3867151487772917,
+   "incidencias": 2,
+   "seg": 0.6049308776855469
+  },
+  {
+   "L": 75,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.10885234568927107,
+   "incidencias": 1,
+   "seg": 1.0506103038787842
+  },
+  {
+   "L": 75,
+   "semilla": 9104,
+   "k": 37,
+   "pruebas": "locales",
+   "D": 0.42953978574154333,
+   "incidencias": 0,
+   "seg": 1.0254032611846924
+  },
+  {
+   "L": 75,
+   "semilla": 9104,
+   "k": 37,
+   "pruebas": "gratis",
+   "D": 0.16284684839922542,
+   "incidencias": 0,
+   "seg": 1.3601255416870117
+  },
+  {
+   "L": 75,
+   "semilla": 9104,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.424219010752405,
+   "incidencias": 0,
+   "seg": 0.9929080009460449
+  },
+  {
+   "L": 75,
+   "semilla": 9104,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.1502422811985809,
+   "incidencias": 0,
+   "seg": 0.9276463985443115
+  },
+  {
+   "L": 75,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.3824865698709863,
+   "incidencias": 0,
+   "seg": 0.522977352142334
+  },
+  {
+   "L": 75,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.17398922748464074,
+   "incidencias": 2,
+   "seg": 1.177309513092041
+  },
+  {
+   "L": 75,
+   "semilla": 9105,
+   "k": 37,
+   "pruebas": "locales",
+   "D": 0.41019860826402765,
+   "incidencias": 0,
+   "seg": 1.2115204334259033
+  },
+  {
+   "L": 75,
+   "semilla": 9105,
+   "k": 37,
+   "pruebas": "gratis",
+   "D": 0.20187943976203715,
+   "incidencias": 0,
+   "seg": 1.472668170928955
+  },
+  {
+   "L": 75,
+   "semilla": 9105,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.4203479319881801,
+   "incidencias": 1,
+   "seg": 1.443089246749878
+  },
+  {
+   "L": 75,
+   "semilla": 9105,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.2217192244060365,
+   "incidencias": 0,
+   "seg": 1.0755531787872314
+  },
+  {
+   "L": 100,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.25673367676004455,
+   "incidencias": 0,
+   "seg": 0.6545412540435791
+  },
+  {
+   "L": 100,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.1893910614946338,
+   "incidencias": 1,
+   "seg": 1.363142967224121
+  },
+  {
+   "L": 100,
+   "semilla": 9101,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.28711854553632477,
+   "incidencias": 0,
+   "seg": 1.0614268779754639
+  },
+  {
+   "L": 100,
+   "semilla": 9101,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.22362408307876558,
+   "incidencias": 0,
+   "seg": 1.5867528915405273
+  },
+  {
+   "L": 100,
+   "semilla": 9101,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.27792432135593426,
+   "incidencias": 0,
+   "seg": 0.8708181381225586
+  },
+  {
+   "L": 100,
+   "semilla": 9101,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.21024945194623465,
+   "incidencias": 0,
+   "seg": 1.0884313583374023
+  },
+  {
+   "L": 100,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.3818160325532793,
+   "incidencias": 1,
+   "seg": 0.6985642910003662
+  },
+  {
+   "L": 100,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.3531847463723601,
+   "incidencias": 2,
+   "seg": 1.429570198059082
+  },
+  {
+   "L": 100,
+   "semilla": 9102,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.393781334927044,
+   "incidencias": 0,
+   "seg": 1.1125285625457764
+  },
+  {
+   "L": 100,
+   "semilla": 9102,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.37836814129970453,
+   "incidencias": 0,
+   "seg": 1.5169520378112793
+  },
+  {
+   "L": 100,
+   "semilla": 9102,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.39872909586431915,
+   "incidencias": 0,
+   "seg": 0.9426765441894531
+  },
+  {
+   "L": 100,
+   "semilla": 9102,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.39269873085953083,
+   "incidencias": 0,
+   "seg": 1.1117379665374756
+  },
+  {
+   "L": 100,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.2457521399849859,
+   "incidencias": 0,
+   "seg": 0.6424002647399902
+  },
+  {
+   "L": 100,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.1817521455211204,
+   "incidencias": 0,
+   "seg": 1.242110013961792
+  },
+  {
+   "L": 100,
+   "semilla": 9103,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.25929157705156036,
+   "incidencias": 0,
+   "seg": 1.059657335281372
+  },
+  {
+   "L": 100,
+   "semilla": 9103,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.21735187119560853,
+   "incidencias": 0,
+   "seg": 1.5530891418457031
+  },
+  {
+   "L": 100,
+   "semilla": 9103,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.26702021697870243,
+   "incidencias": 0,
+   "seg": 0.950465202331543
+  },
+  {
+   "L": 100,
+   "semilla": 9103,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.2260850171832956,
+   "incidencias": 0,
+   "seg": 1.0364179611206055
+  },
+  {
+   "L": 100,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.4344656941003989,
+   "incidencias": 2,
+   "seg": 0.7802858352661133
+  },
+  {
+   "L": 100,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.18687488544699749,
+   "incidencias": 0,
+   "seg": 1.2138276100158691
+  },
+  {
+   "L": 100,
+   "semilla": 9104,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.46684824648201834,
+   "incidencias": 0,
+   "seg": 1.1576361656188965
+  },
+  {
+   "L": 100,
+   "semilla": 9104,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.23093986236880282,
+   "incidencias": 0,
+   "seg": 1.4605731964111328
+  },
+  {
+   "L": 100,
+   "semilla": 9104,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.4544760045079821,
+   "incidencias": 0,
+   "seg": 0.9353663921356201
+  },
+  {
+   "L": 100,
+   "semilla": 9104,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.22861706307409882,
+   "incidencias": 0,
+   "seg": 1.0829801559448242
+  },
+  {
+   "L": 100,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.30374636084272943,
+   "incidencias": 1,
+   "seg": 0.7030215263366699
+  },
+  {
+   "L": 100,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.1326684259506894,
+   "incidencias": 0,
+   "seg": 1.2079968452453613
+  },
+  {
+   "L": 100,
+   "semilla": 9105,
+   "k": 50,
+   "pruebas": "locales",
+   "D": 0.32855793622212304,
+   "incidencias": 0,
+   "seg": 1.2118768692016602
+  },
+  {
+   "L": 100,
+   "semilla": 9105,
+   "k": 50,
+   "pruebas": "gratis",
+   "D": 0.15281394919436583,
+   "incidencias": 0,
+   "seg": 1.5343079566955566
+  },
+  {
+   "L": 100,
+   "semilla": 9105,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.33545140098691995,
+   "incidencias": 0,
+   "seg": 0.8550801277160645
+  },
+  {
+   "L": 100,
+   "semilla": 9105,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.16992173841983355,
+   "incidencias": 0,
+   "seg": 0.9074873924255371
+  },
+  {
+   "L": 150,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.1505837803034331,
+   "incidencias": 0,
+   "seg": 0.9484748840332031
+  },
+  {
+   "L": 150,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.1472885187618761,
+   "incidencias": 1,
+   "seg": 1.8253135681152344
+  },
+  {
+   "L": 150,
+   "semilla": 9101,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.16407409461216332,
+   "incidencias": 0,
+   "seg": 1.2555654048919678
+  },
+  {
+   "L": 150,
+   "semilla": 9101,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.16277666001998448,
+   "incidencias": 0,
+   "seg": 1.8170928955078125
+  },
+  {
+   "L": 150,
+   "semilla": 9101,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.17624611937356677,
+   "incidencias": 0,
+   "seg": 1.0819432735443115
+  },
+  {
+   "L": 150,
+   "semilla": 9101,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.1761992425614869,
+   "incidencias": 0,
+   "seg": 1.117478609085083
+  },
+  {
+   "L": 150,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.16630170367435754,
+   "incidencias": 0,
+   "seg": 0.9844663143157959
+  },
+  {
+   "L": 150,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.11763012033799539,
+   "incidencias": 0,
+   "seg": 1.762298345565796
+  },
+  {
+   "L": 150,
+   "semilla": 9102,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.17353216598731247,
+   "incidencias": 0,
+   "seg": 1.2559213638305664
+  },
+  {
+   "L": 150,
+   "semilla": 9102,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.13264811783261848,
+   "incidencias": 0,
+   "seg": 1.7145740985870361
+  },
+  {
+   "L": 150,
+   "semilla": 9102,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.17526895331408865,
+   "incidencias": 0,
+   "seg": 1.0198042392730713
+  },
+  {
+   "L": 150,
+   "semilla": 9102,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.1337594311352601,
+   "incidencias": 0,
+   "seg": 1.0375263690948486
+  },
+  {
+   "L": 150,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.13068284183189272,
+   "incidencias": 1,
+   "seg": 0.9890921115875244
+  },
+  {
+   "L": 150,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.11951665907390614,
+   "incidencias": 0,
+   "seg": 1.7118704319000244
+  },
+  {
+   "L": 150,
+   "semilla": 9103,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.14263630226865004,
+   "incidencias": 0,
+   "seg": 1.2113921642303467
+  },
+  {
+   "L": 150,
+   "semilla": 9103,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.136094947884125,
+   "incidencias": 0,
+   "seg": 1.7549312114715576
+  },
+  {
+   "L": 150,
+   "semilla": 9103,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.14006128815891777,
+   "incidencias": 1,
+   "seg": 1.996387004852295
+  },
+  {
+   "L": 150,
+   "semilla": 9103,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.1363333552629724,
+   "incidencias": 0,
+   "seg": 1.0259671211242676
+  },
+  {
+   "L": 150,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.15701101723662259,
+   "incidencias": 0,
+   "seg": 0.9189200401306152
+  },
+  {
+   "L": 150,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.09941723924190525,
+   "incidencias": 1,
+   "seg": 1.886425495147705
+  },
+  {
+   "L": 150,
+   "semilla": 9104,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.16617381570900475,
+   "incidencias": 0,
+   "seg": 1.2364931106567383
+  },
+  {
+   "L": 150,
+   "semilla": 9104,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.11441238856560432,
+   "incidencias": 0,
+   "seg": 1.7662606239318848
+  },
+  {
+   "L": 150,
+   "semilla": 9104,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.16642371502331185,
+   "incidencias": 0,
+   "seg": 0.9818627834320068
+  },
+  {
+   "L": 150,
+   "semilla": 9104,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.11767109941979617,
+   "incidencias": 0,
+   "seg": 0.936274528503418
+  },
+  {
+   "L": 150,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.2178536393761361,
+   "incidencias": 2,
+   "seg": 1.0059814453125
+  },
+  {
+   "L": 150,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.14724803319844093,
+   "incidencias": 1,
+   "seg": 1.7845559120178223
+  },
+  {
+   "L": 150,
+   "semilla": 9105,
+   "k": 75,
+   "pruebas": "locales",
+   "D": 0.22735498086443057,
+   "incidencias": 0,
+   "seg": 1.273496150970459
+  },
+  {
+   "L": 150,
+   "semilla": 9105,
+   "k": 75,
+   "pruebas": "gratis",
+   "D": 0.16974876256121563,
+   "incidencias": 0,
+   "seg": 1.7024993896484375
+  },
+  {
+   "L": 150,
+   "semilla": 9105,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.22168389723398468,
+   "incidencias": 0,
+   "seg": 0.9379270076751709
+  },
+  {
+   "L": 150,
+   "semilla": 9105,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.1672112903582222,
+   "incidencias": 0,
+   "seg": 1.022432565689087
+  },
+  {
+   "L": 200,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.10755890948313587,
+   "incidencias": 0,
+   "seg": 1.1979773044586182
+  },
+  {
+   "L": 200,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.10525826004681273,
+   "incidencias": 1,
+   "seg": 2.33804988861084
+  },
+  {
+   "L": 200,
+   "semilla": 9101,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.11076989103543422,
+   "incidencias": 0,
+   "seg": 1.438450574874878
+  },
+  {
+   "L": 200,
+   "semilla": 9101,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.11016783268687474,
+   "incidencias": 0,
+   "seg": 2.015134572982788
+  },
+  {
+   "L": 200,
+   "semilla": 9101,
+   "k": 200,
+   "pruebas": "locales",
+   "D": 0.1135835479035608,
+   "incidencias": 0,
+   "seg": 0.9045908451080322
+  },
+  {
+   "L": 200,
+   "semilla": 9101,
+   "k": 200,
+   "pruebas": "gratis",
+   "D": 0.1135689111082004,
+   "incidencias": 0,
+   "seg": 0.9666886329650879
+  },
+  {
+   "L": 200,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.065222715497089,
+   "incidencias": 1,
+   "seg": 1.2839560508728027
+  },
+  {
+   "L": 200,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.05738095902140109,
+   "incidencias": 1,
+   "seg": 2.4115824699401855
+  },
+  {
+   "L": 200,
+   "semilla": 9102,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.07145450550591476,
+   "incidencias": 0,
+   "seg": 1.4710485935211182
+  },
+  {
+   "L": 200,
+   "semilla": 9102,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.06605754662673483,
+   "incidencias": 0,
+   "seg": 1.9747984409332275
+  },
+  {
+   "L": 200,
+   "semilla": 9102,
+   "k": 200,
+   "pruebas": "locales",
+   "D": 0.0739265014348783,
+   "incidencias": 0,
+   "seg": 0.9480259418487549
+  },
+  {
+   "L": 200,
+   "semilla": 9102,
+   "k": 200,
+   "pruebas": "gratis",
+   "D": 0.07022966978411087,
+   "incidencias": 0,
+   "seg": 1.0028908252716064
+  },
+  {
+   "L": 200,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.07670407964631126,
+   "incidencias": 0,
+   "seg": 1.1820180416107178
+  },
+  {
+   "L": 200,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.07618978214314144,
+   "incidencias": 1,
+   "seg": 2.4407620429992676
+  },
+  {
+   "L": 200,
+   "semilla": 9103,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.08198035575478585,
+   "incidencias": 0,
+   "seg": 1.4609522819519043
+  },
+  {
+   "L": 200,
+   "semilla": 9103,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.08195747499716818,
+   "incidencias": 0,
+   "seg": 2.0290727615356445
+  },
+  {
+   "L": 200,
+   "semilla": 9103,
+   "k": 200,
+   "pruebas": "locales",
+   "D": 0.08213309451566772,
+   "incidencias": 0,
+   "seg": 0.9713859558105469
+  },
+  {
+   "L": 200,
+   "semilla": 9103,
+   "k": 200,
+   "pruebas": "gratis",
+   "D": 0.0821153232826077,
+   "incidencias": 0,
+   "seg": 0.9819693565368652
+  },
+  {
+   "L": 200,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.06006138535332447,
+   "incidencias": 1,
+   "seg": 1.2310278415679932
+  },
+  {
+   "L": 200,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.0600260178209954,
+   "incidencias": 2,
+   "seg": 2.4208130836486816
+  },
+  {
+   "L": 200,
+   "semilla": 9104,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.06731735183817888,
+   "incidencias": 0,
+   "seg": 1.4330291748046875
+  },
+  {
+   "L": 200,
+   "semilla": 9104,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.0671852585460134,
+   "incidencias": 0,
+   "seg": 1.9929029941558838
+  },
+  {
+   "L": 200,
+   "semilla": 9104,
+   "k": 200,
+   "pruebas": "locales",
+   "D": 0.07250946292328889,
+   "incidencias": 0,
+   "seg": 1.1302993297576904
+  },
+  {
+   "L": 200,
+   "semilla": 9104,
+   "k": 200,
+   "pruebas": "gratis",
+   "D": 0.07250919273340395,
+   "incidencias": 0,
+   "seg": 1.012282133102417
+  },
+  {
+   "L": 200,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.07298681810271143,
+   "incidencias": 0,
+   "seg": 1.1775062084197998
+  },
+  {
+   "L": 200,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.07139002050100539,
+   "incidencias": 0,
+   "seg": 2.2048213481903076
+  },
+  {
+   "L": 200,
+   "semilla": 9105,
+   "k": 100,
+   "pruebas": "locales",
+   "D": 0.08228178470690797,
+   "incidencias": 0,
+   "seg": 1.4174296855926514
+  },
+  {
+   "L": 200,
+   "semilla": 9105,
+   "k": 100,
+   "pruebas": "gratis",
+   "D": 0.08112813674798347,
+   "incidencias": 0,
+   "seg": 1.9458932876586914
+  },
+  {
+   "L": 200,
+   "semilla": 9105,
+   "k": 200,
+   "pruebas": "locales",
+   "D": 0.08474228742546437,
+   "incidencias": 0,
+   "seg": 1.0174217224121094
+  },
+  {
+   "L": 200,
+   "semilla": 9105,
+   "k": 200,
+   "pruebas": "gratis",
+   "D": 0.08472983266858942,
+   "incidencias": 0,
+   "seg": 1.1557064056396484
+  },
+  {
+   "L": 300,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.017474644459945978,
+   "incidencias": 0,
+   "seg": 1.7219493389129639
+  },
+  {
+   "L": 300,
+   "semilla": 9101,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.017474644545698626,
+   "incidencias": 1,
+   "seg": 3.247526168823242
+  },
+  {
+   "L": 300,
+   "semilla": 9101,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.019286795407624763,
+   "incidencias": 0,
+   "seg": 1.6354591846466064
+  },
+  {
+   "L": 300,
+   "semilla": 9101,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.01928679542412417,
+   "incidencias": 0,
+   "seg": 2.4352309703826904
+  },
+  {
+   "L": 300,
+   "semilla": 9101,
+   "k": 300,
+   "pruebas": "locales",
+   "D": 0.026935157808972557,
+   "incidencias": 0,
+   "seg": 0.9426157474517822
+  },
+  {
+   "L": 300,
+   "semilla": 9101,
+   "k": 300,
+   "pruebas": "gratis",
+   "D": 0.026935162959084005,
+   "incidencias": 0,
+   "seg": 0.9156668186187744
+  },
+  {
+   "L": 300,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.018224100303305908,
+   "incidencias": 1,
+   "seg": 1.7793633937835693
+  },
+  {
+   "L": 300,
+   "semilla": 9102,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.01822410444771213,
+   "incidencias": 1,
+   "seg": 3.4147164821624756
+  },
+  {
+   "L": 300,
+   "semilla": 9102,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.019783387022994366,
+   "incidencias": 0,
+   "seg": 1.6498351097106934
+  },
+  {
+   "L": 300,
+   "semilla": 9102,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.01978338703057585,
+   "incidencias": 0,
+   "seg": 2.444396495819092
+  },
+  {
+   "L": 300,
+   "semilla": 9102,
+   "k": 300,
+   "pruebas": "locales",
+   "D": 0.021666828772626115,
+   "incidencias": 0,
+   "seg": 0.9124729633331299
+  },
+  {
+   "L": 300,
+   "semilla": 9102,
+   "k": 300,
+   "pruebas": "gratis",
+   "D": 0.02166682139997879,
+   "incidencias": 0,
+   "seg": 0.9626638889312744
+  },
+  {
+   "L": 300,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.027180777428016046,
+   "incidencias": 0,
+   "seg": 1.7300498485565186
+  },
+  {
+   "L": 300,
+   "semilla": 9103,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.02715339144789555,
+   "incidencias": 1,
+   "seg": 3.4675467014312744
+  },
+  {
+   "L": 300,
+   "semilla": 9103,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.028674855049083327,
+   "incidencias": 0,
+   "seg": 1.6452836990356445
+  },
+  {
+   "L": 300,
+   "semilla": 9103,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.0286748550392356,
+   "incidencias": 0,
+   "seg": 2.4564566612243652
+  },
+  {
+   "L": 300,
+   "semilla": 9103,
+   "k": 300,
+   "pruebas": "locales",
+   "D": 0.03242406439551186,
+   "incidencias": 0,
+   "seg": 0.898669958114624
+  },
+  {
+   "L": 300,
+   "semilla": 9103,
+   "k": 300,
+   "pruebas": "gratis",
+   "D": 0.032424063960573735,
+   "incidencias": 0,
+   "seg": 0.9279134273529053
+  },
+  {
+   "L": 300,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.021159720907549542,
+   "incidencias": 0,
+   "seg": 1.7265923023223877
+  },
+  {
+   "L": 300,
+   "semilla": 9104,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.021159720774181903,
+   "incidencias": 0,
+   "seg": 3.240189552307129
+  },
+  {
+   "L": 300,
+   "semilla": 9104,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.022419681719990234,
+   "incidencias": 0,
+   "seg": 1.6396212577819824
+  },
+  {
+   "L": 300,
+   "semilla": 9104,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.022419681830609058,
+   "incidencias": 0,
+   "seg": 2.4515364170074463
+  },
+  {
+   "L": 300,
+   "semilla": 9104,
+   "k": 300,
+   "pruebas": "locales",
+   "D": 0.029042441178222606,
+   "incidencias": 0,
+   "seg": 0.9194169044494629
+  },
+  {
+   "L": 300,
+   "semilla": 9104,
+   "k": 300,
+   "pruebas": "gratis",
+   "D": 0.029042438521317243,
+   "incidencias": 0,
+   "seg": 0.949580192565918
+  },
+  {
+   "L": 300,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 0.020057490537783725,
+   "incidencias": 1,
+   "seg": 1.7904002666473389
+  },
+  {
+   "L": 300,
+   "semilla": 9105,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.020057491187207028,
+   "incidencias": 1,
+   "seg": 3.3407695293426514
+  },
+  {
+   "L": 300,
+   "semilla": 9105,
+   "k": 150,
+   "pruebas": "locales",
+   "D": 0.021696077558710603,
+   "incidencias": 0,
+   "seg": 1.5954716205596924
+  },
+  {
+   "L": 300,
+   "semilla": 9105,
+   "k": 150,
+   "pruebas": "gratis",
+   "D": 0.02169607759457145,
+   "incidencias": 0,
+   "seg": 2.4140148162841797
+  },
+  {
+   "L": 300,
+   "semilla": 9105,
+   "k": 300,
+   "pruebas": "locales",
+   "D": 0.0238231933238625,
+   "incidencias": 0,
+   "seg": 0.8984317779541016
+  },
+  {
+   "L": 300,
+   "semilla": 9105,
+   "k": 300,
+   "pruebas": "gratis",
+   "D": 0.02382319313852241,
+   "incidencias": 0,
+   "seg": 0.9320669174194336
+  }
+ ],
+ "senal": {
+  "10_9101": {
+   "ideal": -0.047219651788790284,
+   "ruidoso": -0.04218916874385493
+  },
+  "10_9102": {
+   "ideal": 0.07161741575911525,
+   "ruidoso": 0.06007043532927664
+  },
+  "10_9103": {
+   "ideal": 0.3014993490982725,
+   "ruidoso": 0.2664683165566275
+  },
+  "10_9104": {
+   "ideal": 0.22940570132452076,
+   "ruidoso": 0.2032903789846495
+  },
+  "10_9105": {
+   "ideal": 0.4488114106561739,
+   "ruidoso": 0.3924090856655482
+  },
+  "25_9101": {
+   "ideal": -0.21372092431999765,
+   "ruidoso": -0.1542411219455395
+  },
+  "25_9102": {
+   "ideal": -0.32183978147900283,
+   "ruidoso": -0.22167254487518193
+  },
+  "25_9103": {
+   "ideal": -0.026972982223015043,
+   "ruidoso": -0.023828954241740002
+  },
+  "25_9104": {
+   "ideal": 0.451979899266154,
+   "ruidoso": 0.32214886234536844
+  },
+  "25_9105": {
+   "ideal": -0.6567767214778231,
+   "ruidoso": -0.45860615340231303
+  },
+  "50_9101": {
+   "ideal": 0.397354274531889,
+   "ruidoso": 0.2032010350645332
+  },
+  "50_9102": {
+   "ideal": 0.51849616710458,
+   "ruidoso": 0.2468387962609555
+  },
+  "50_9103": {
+   "ideal": 0.5503944464764867,
+   "ruidoso": 0.26455236010695404
+  },
+  "50_9104": {
+   "ideal": 0.2076509384629579,
+   "ruidoso": 0.11549643028526146
+  },
+  "50_9105": {
+   "ideal": -0.41543237437085756,
+   "ruidoso": -0.21031593554858152
+  },
+  "75_9101": {
+   "ideal": 0.3691552466521082,
+   "ruidoso": 0.13233377699522836
+  },
+  "75_9102": {
+   "ideal": 0.19428996538428994,
+   "ruidoso": 0.06325018368767474
+  },
+  "75_9103": {
+   "ideal": -0.4802129088123096,
+   "ruidoso": -0.1534430422339716
+  },
+  "75_9104": {
+   "ideal": -0.2748733767418967,
+   "ruidoso": -0.0954673549340346
+  },
+  "75_9105": {
+   "ideal": 0.4957471162135641,
+   "ruidoso": 0.1655792178842444
+  },
+  "100_9101": {
+   "ideal": 0.17571451478249756,
+   "ruidoso": 0.03894571195748567
+  },
+  "100_9102": {
+   "ideal": -0.512819544688878,
+   "ruidoso": -0.12847835571223687
+  },
+  "100_9103": {
+   "ideal": -0.028249204180560344,
+   "ruidoso": -0.009803446215392253
+  },
+  "100_9104": {
+   "ideal": 0.8359077755311141,
+   "ruidoso": 0.20838193695348428
+  },
+  "100_9105": {
+   "ideal": -0.4053674001377209,
+   "ruidoso": -0.10696175753359796
+  },
+  "150_9101": {
+   "ideal": -0.3425857631152426,
+   "ruidoso": -0.04989678362605898
+  },
+  "150_9102": {
+   "ideal": -0.383544630396168,
+   "ruidoso": -0.04925348132728073
+  },
+  "150_9103": {
+   "ideal": -0.09463449447083727,
+   "ruidoso": -0.003076869798790627
+  },
+  "150_9104": {
+   "ideal": 0.16085085364422508,
+   "ruidoso": 0.02847809147227287
+  },
+  "150_9105": {
+   "ideal": -0.6928232002052398,
+   "ruidoso": -0.08477594853766211
+  },
+  "200_9101": {
+   "ideal": -0.6696740931801012,
+   "ruidoso": -0.04190848039954448
+  },
+  "200_9102": {
+   "ideal": 0.0781403976779581,
+   "ruidoso": 0.0025545303468775676
+  },
+  "200_9103": {
+   "ideal": 0.1933631380937607,
+   "ruidoso": 0.014558314275982726
+  },
+  "200_9104": {
+   "ideal": -0.1022858786299701,
+   "ruidoso": -0.005237800011515997
+  },
+  "200_9105": {
+   "ideal": -0.23675649917588665,
+   "ruidoso": -0.01759883255588883
+  },
+  "300_9101": {
+   "ideal": 0.012871741598927192,
+   "ruidoso": -0.0035598471038821716
+  },
+  "300_9102": {
+   "ideal": -0.11533777942168055,
+   "ruidoso": 0.0004014850770575895
+  },
+  "300_9103": {
+   "ideal": 0.6635516961290098,
+   "ruidoso": 0.010882161206899
+  },
+  "300_9104": {
+   "ideal": 0.2854951323287661,
+   "ruidoso": 0.005022927970527863
+  },
+  "300_9105": {
+   "ideal": 0.08244409608045083,
+   "ruidoso": 0.0010782849376176074
+  }
+ }
+}

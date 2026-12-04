@@ -1,0 +1,11 @@
+triangulo_p1      global ⟨C⟩=-1.00 | locales: 3.06 3.06 3.08 3.10 3.16 3.39 | gratis: 0.12 0.13 0.15 0.20 0.33 0.90 | ventaja gratis: 96% 96% 95% 94% 90% 74%
+triangulo_p1      local  ⟨C⟩=-1.00 | locales: 3.06 3.06 3.08 3.10 3.16 3.39 | gratis: 0.12 0.15 0.20 0.33 0.90 3.39 | ventaja gratis: 96% 95% 94% 89% 72% -0%
+camino4_p1        global ⟨C⟩=-1.76 | locales: 4.28 4.28 4.29 4.30 4.34 4.50 | gratis: 1.01 1.04 1.08 1.18 1.42 2.21 | ventaja gratis: 76% 76% 75% 73% 67% 51%
+camino4_p1        local  ⟨C⟩=-1.76 | locales: 4.28 4.28 4.29 4.30 4.34 4.50 | gratis: 1.01 1.07 1.18 1.42 2.20 4.50 | ventaja gratis: 76% 75% 73% 67% 49% -0%
+ciclo4_p1         global ⟨C⟩=-2.00 | locales: 5.22 5.22 5.23 5.25 5.32 5.56 | gratis: 1.92 1.95 2.00 2.10 2.35 3.19 | ventaja gratis: 63% 63% 62% 60% 56% 43%
+ciclo4_p1         local  ⟨C⟩=-2.00 | locales: 5.22 5.22 5.23 5.25 5.32 5.56 | gratis: 1.92 1.98 2.10 2.35 3.19 5.56 | ventaja gratis: 63% 62% 60% 55% 40% -0%
+cuadrado_diag_p1  global ⟨C⟩=-1.47 | locales: 4.85 4.86 4.88 4.91 5.02 5.42 | gratis: 0.55 0.58 0.64 0.75 1.05 2.11 | ventaja gratis: 89% 88% 87% 85% 79% 61%
+cuadrado_diag_p1  local  ⟨C⟩=-1.47 | locales: 4.85 4.86 4.88 4.91 5.02 5.42 | gratis: 0.55 0.62 0.75 1.05 2.11 5.42 | ventaja gratis: 89% 87% 85% 79% 58% -0%
+gato_ciclo4_p2    global ⟨C⟩=-4.00 | locales: 8.00 8.00 8.00 8.00 8.00 8.00 | gratis: 8.00 8.00 8.00 8.00 8.00 8.00 | ventaja gratis: -0% -0% -0% -0% -0% -0%
+gato_ciclo4_p2    local  ⟨C⟩=-4.00 | locales: 8.00 8.00 8.00 8.00 8.00 8.00 | gratis: 8.00 8.00 8.00 8.00 8.00 8.00 | ventaja gratis: -0% -0% -0% -0% -0% -0%
+L = [0, 10, 25, 50, 100, 200]; series no decrecientes: 20/20

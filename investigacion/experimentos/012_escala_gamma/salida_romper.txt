@@ -1,0 +1,14 @@
+(1) ladrillo c=0: D/‖ρ−I/d‖₁ para γ ≤ 0,01: 0.99–1.27
+(1) ladrillo c=5: D/‖ρ−I/d‖₁ para γ ≤ 0,01: 0.87–1.25
+(2) ladrillo γ=0.01: D(c=5)/D(c=0) = 0.40   (heurística 1/√6 = 0.41)
+(2) ladrillo γ=0.003: D(c=5)/D(c=0) = 0.45   (heurística 1/√6 = 0.41)
+(2) ladrillo γ=0.001: D(c=5)/D(c=0) = 0.43   (heurística 1/√6 = 0.41)
+(1) haar c=0: D/‖ρ−I/d‖₁ para γ ≤ 0,01: 0.99–1.24
+(1) haar c=5: D/‖ρ−I/d‖₁ para γ ≤ 0,01: 0.85–1.32
+(2) haar γ=0.01: D(c=5)/D(c=0) = 0.37   (heurística 1/√6 = 0.41)
+(2) haar γ=0.003: D(c=5)/D(c=0) = 0.42   (heurística 1/√6 = 0.41)
+(2) haar γ=0.001: D(c=5)/D(c=0) = 0.41   (heurística 1/√6 = 0.41)
+(3) ladrillo γ=0.01: señal |⟨ZZZ⟩| media 0.0055; D medio 0.0670; D > señal en 5/5
+(3) ladrillo γ=0.001: señal |⟨ZZZ⟩| media 0.0026; D medio 0.0217; D > señal en 5/5
+(3) haar γ=0.01: señal |⟨ZZZ⟩| media 0.0067; D medio 0.0711; D > señal en 5/5
+(3) haar γ=0.001: señal |⟨ZZZ⟩| media 0.0029; D medio 0.0216; D > señal en 5/5

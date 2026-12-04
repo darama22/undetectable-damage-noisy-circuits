@@ -1,0 +1,12 @@
+(1) Reproducción del exp. 016 (gratis, L = 50) con analizar_mitigado (modo calibrado):
+  triangulo_p1 global: qguard 0.1983  exp. 016 0.1983
+  triangulo_p1 local: qguard 0.3278  exp. 016 0.3278
+  camino4_p1 global: qguard 1.1782  exp. 016 1.1782
+  camino4_p1 local: qguard 1.4179  exp. 016 1.4179
+(2) QAOA con Heron ×10 en todo el circuito, mitigación calibrada (peor de k = 1 y k = L):
+  triangulo_p1       L =  5: η = 0.841; D crudo 0.439 → corregido 0.522 (+19 %); señal ideal -1.00; k=1 0.136, k=L (mixto) 0.439
+  triangulo_p2       L =  9: η = 0.565; D crudo 0.379 → corregido 0.672 (+77 %); señal ideal -1.00; k=1 0.137, k=L (mixto) 0.379
+  triangulo_p3       L = 13: η = 0.716; D crudo 0.755 → corregido 1.054 (+40 %); señal ideal -1.00; k=1 0.136, k=L (mixto) 0.755
+  camino4_p1         L =  5: η = 0.818; D crudo 1.359 → corregido 1.661 (+22 %); señal ideal -1.76; k=1 0.797, k=L (general) 1.359
+  ciclo4_p1          L =  6: η = 0.788; D crudo 2.230 → corregido 2.830 (+27 %); señal ideal -2.00; k=1 1.370, k=L (general) 2.230
+  cuadrado_diag_p1   L =  7: η = 0.787; D crudo 1.677 → corregido 2.130 (+27 %); señal ideal -1.47; k=1 0.493, k=L (general) 1.677

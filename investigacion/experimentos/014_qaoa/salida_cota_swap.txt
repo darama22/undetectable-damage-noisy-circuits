@@ -1,0 +1,10 @@
+qaoa_p1 heron    : cota 0.200 (subida 0.200, bajada 0.017); peor D gratis 0.170
+qaoa_p1 heron_x10: cota 0.832 (subida 0.832, bajada 0.159); peor D gratis 0.439
+qaoa_p1 ninguno  : cota 0.120 (subida 0.120, bajada 0.000); peor D gratis 0.120
+qaoa_p2 heron    : cota 0.261 (subida 0.261, bajada 0.055); peor D gratis 0.178
+qaoa_p2 heron_x10: cota 1.272 (subida 1.272, bajada 0.435); peor D gratis 0.379
+qaoa_p2 ninguno  : cota 0.120 (subida 0.120, bajada 0.000); peor D gratis 0.120
+qaoa_p3 heron    : cota 0.319 (subida 0.319, bajada 0.031); peor D gratis 0.279
+qaoa_p3 heron_x10: cota 1.615 (subida 1.615, bajada 0.284); peor D gratis 0.755
+qaoa_p3 ninguno  : cota 0.120 (subida 0.120, bajada 0.000); peor D gratis 0.120
+violaciones: 0/81

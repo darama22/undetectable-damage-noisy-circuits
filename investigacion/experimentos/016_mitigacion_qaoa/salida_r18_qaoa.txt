@@ -1,0 +1,7 @@
+estado (ruido local)   L=0    L=10   L=25   L=50   L=100  L=200
+señal que queda η_C    1.000  0.818  0.605  0.366  0.134  0.018
+triangulo_p1              96%     95%     94%     89%     72%     -0%
+camino4_p1                76%     75%     73%     67%     49%     -0%
+ciclo4_p1                 63%     62%     60%     55%     40%     -0%
+cuadrado_diag_p1          89%     87%     85%     79%     58%     -0%
+gato_ciclo4_p2            -0%     -0%     -0%     -0%     -0%     -0%

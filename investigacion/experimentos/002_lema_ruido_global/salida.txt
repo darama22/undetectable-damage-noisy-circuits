@@ -1,0 +1,46 @@
+A semilla=1 p=0.01: formula=0.647360  datos en [0.647360,0.647360]  err=2.13e-08
+A semilla=1 p=0.03: formula=0.443682  datos en [0.443682,0.443682]  err=1.36e-08
+A semilla=1 p=0.05: formula=0.304649  datos en [0.304649,0.304649]  err=1.19e-08
+A semilla=1 p=0.1: formula=0.120160  datos en [0.120160,0.120160]  err=9.22e-09
+A semilla=2 p=0.01: formula=0.610945  datos en [0.610945,0.610945]  err=4.19e-08
+A semilla=2 p=0.03: formula=0.415886  datos en [0.415886,0.415886]  err=8.00e-08
+A semilla=2 p=0.05: formula=0.283380  datos en [0.283380,0.283380]  err=3.11e-08
+A semilla=2 p=0.1: formula=0.110043  datos en [0.110043,0.110043]  err=1.90e-08
+A semilla=3 p=0.01: formula=0.525371  datos en [0.525371,0.525371]  err=3.43e-08
+A semilla=3 p=0.03: formula=0.362993  datos en [0.362993,0.362993]  err=4.84e-08
+A semilla=3 p=0.05: formula=0.253079  datos en [0.253079,0.253079]  err=2.30e-08
+A semilla=3 p=0.1: formula=0.111014  datos en [0.111014,0.111014]  err=2.82e-08
+A semilla=4 p=0.01: formula=0.571358  datos en [0.571358,0.571358]  err=9.07e-08
+A semilla=4 p=0.03: formula=0.399792  datos en [0.399792,0.399792]  err=4.00e-08
+A semilla=4 p=0.05: formula=0.281834  datos en [0.281834,0.281834]  err=3.51e-08
+A semilla=4 p=0.1: formula=0.119845  datos en [0.119845,0.119845]  err=1.49e-08
+A semilla=5 p=0.01: formula=1.153139  datos en [1.153139,1.153139]  err=5.81e-08
+A semilla=5 p=0.03: formula=0.780083  datos en [0.780083,0.780083]  err=4.39e-08
+A semilla=5 p=0.05: formula=0.527885  datos en [0.527885,0.527885]  err=2.59e-08
+A semilla=5 p=0.1: formula=0.205461  datos en [0.205461,0.205461]  err=2.76e-08
+A: error máximo |formula - datos| = 9.07e-08  (1.0s)
+
+B global s=11 p=0.05 delta=0.01: formula=0.70644 D(k)=[0.70644, 0.70644, 0.70644, 0.70644, 0.70644, 0.70644] err=2.05e-08
+B global s=11 p=0.05 delta=0.05: formula=0.73318 D(k)=[0.73318, 0.73318, 0.73318, 0.73318, 0.73318, 0.73318] err=2.30e-08
+B global s=11 p=0.2 delta=0.01: formula=0.25649 D(k)=[0.25649, 0.25649, 0.25649, 0.25649, 0.25649, 0.25649] err=1.01e-08
+B global s=11 p=0.2 delta=0.05: formula=0.27579 D(k)=[0.27579, 0.27579, 0.27579, 0.27579, 0.27579, 0.27579] err=1.23e-08
+B global s=12 p=0.05 delta=0.01: formula=0.73385 D(k)=[0.73385, 0.73385, 0.73385, 0.73385, 0.73385, 0.73385] err=1.93e-08
+B global s=12 p=0.05 delta=0.05: formula=0.74157 D(k)=[0.74157, 0.74157, 0.74157, 0.74157, 0.74157, 0.74157] err=1.10e-08
+B global s=12 p=0.2 delta=0.01: formula=0.26323 D(k)=[0.26323, 0.26323, 0.26323, 0.26323, 0.26323, 0.26323] err=1.30e-08
+B global s=12 p=0.2 delta=0.05: formula=0.26614 D(k)=[0.26614, 0.26614, 0.26614, 0.26614, 0.26614, 0.26614] err=3.93e-09
+B_3cubits_global: error máximo = 2.30e-08 (101.1s)
+
+C local s=11 p=0.05 delta=0.01: formula=0.70644 D(k)=[0.48624, 0.52297, 0.5287, 0.54675, 0.55375, 0.56763] err=2.20e-01
+C local s=11 p=0.05 delta=0.05: formula=0.73318 D(k)=[0.51411, 0.54877, 0.55011, 0.56813, 0.57345, 0.58457] err=2.19e-01
+C local s=11 p=0.2 delta=0.01: formula=0.25649 D(k)=[0.05367, 0.06769, 0.07021, 0.0785, 0.07754, 0.0817] err=2.03e-01
+C local s=11 p=0.2 delta=0.05: formula=0.27579 D(k)=[0.06249, 0.07753, 0.0766, 0.08443, 0.08188, 0.08206] err=2.13e-01
+C local s=12 p=0.05 delta=0.01: formula=0.73385 D(k)=[0.50001, 0.53352, 0.53807, 0.54278, 0.53513, 0.54673] err=2.34e-01
+C local s=12 p=0.05 delta=0.05: formula=0.74157 D(k)=[0.51475, 0.54553, 0.55498, 0.55796, 0.54887, 0.55094] err=2.27e-01
+C local s=12 p=0.2 delta=0.01: formula=0.26323 D(k)=[0.05711, 0.07327, 0.07718, 0.07924, 0.07553, 0.07485] err=2.06e-01
+C local s=12 p=0.2 delta=0.05: formula=0.26614 D(k)=[0.05948, 0.07711, 0.08092, 0.0817, 0.07652, 0.07492] err=2.07e-01
+C_3cubits_local_control: error máximo = 2.34e-01 (83.1s)
+
+D p=0.05: unitario por k = {1: np.float64(0.6595445963881867), 4: np.float64(0.6595445963942427), 8: np.float64(0.6595445963880788)}, mixto (fórmula) = 0.68306
+D p=0.1: unitario por k = {1: np.float64(0.449838744759421), 4: np.float64(0.44983874475929814), 8: np.float64(0.4498387447587437)}, mixto (fórmula) = 0.45726
+incidencias del solucionador: 88
+guardado en C:\Users\darama\OneDrive\Escritorio\INVESTIGACION\investigacion\experimentos\002_lema_ruido_global\resultados.json

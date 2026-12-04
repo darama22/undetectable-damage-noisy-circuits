@@ -1,0 +1,16 @@
+grafo p ruido | ⟨C⟩ honesto (ideal) | SWAP medio (mín) | peor D loc | peor D gratis | reducción | cota L4
+ciclo4        1 heron   | -1.953 (-2.000) | 0.742 (0.742) | 5.173 | 1.981 |   62 % | 2.221
+ciclo4        1 ninguno | -2.000 (-2.000) | 0.750 (0.750) | 5.216 | 1.921 |   63 % | 2.160
+ciclo4        2 heron   | -3.752 (-4.000) | 0.033 (0.031) | 7.733 | 7.645 |    1 % | 7.752
+ciclo4        2 ninguno | -4.000 (-4.000) | -0.000 (-0.000) | 8.000 | 8.000 |   -0 % | 8.000
+camino4       1 heron   | -1.725 (-1.760) | 0.750 (0.671) | 4.239 | 1.057 |   75 % | 1.622
+camino4       1 ninguno | -1.760 (-1.760) | 0.756 (0.676) | 4.276 | 1.008 |   76 % | 1.582
+camino4       2 heron   | -2.373 (-2.464) | 0.296 (0.215) | 5.278 | 2.034 |   61 % | 4.346
+camino4       2 ninguno | -2.464 (-2.464) | 0.289 (0.204) | 5.377 | 1.869 |   65 % | 4.389
+cuadrado_diag 1 heron   | -1.440 (-1.474) | 0.920 (0.905) | 4.850 | 0.714 |   85 % | 1.560
+cuadrado_diag 1 ninguno | -1.474 (-1.474) | 0.936 (0.921) | 4.851 | 0.552 |   89 % | 1.526
+cuadrado_diag 2 heron   | -2.532 (-2.712) | 0.602 (0.510) | 7.504 | 2.538 |   66 % | 4.184
+cuadrado_diag 2 ninguno | -2.712 (-2.712) | 0.610 (0.513) | 7.705 | 1.813 |   76 % | 4.099
+correlación (Pearson) SWAP medio ↔ reducción: 0.87 (n = 12)
+ninguno 0.87 sin ciclo4 p2: 0.65 [(np.float64(0.75), np.float64(0.63)), (np.float64(-0.0), np.float64(-0.0)), (np.float64(0.76), np.float64(0.76)), (np.float64(0.29), np.float64(0.65)), (np.float64(0.94), np.float64(0.89)), (np.float64(0.61), np.float64(0.76))]
+heron 0.88 sin ciclo4 p2: 0.74 [(np.float64(0.74), np.float64(0.62)), (np.float64(0.03), np.float64(0.01)), (np.float64(0.75), np.float64(0.75)), (np.float64(0.3), np.float64(0.61)), (np.float64(0.92), np.float64(0.85)), (np.float64(0.6), np.float64(0.66))]

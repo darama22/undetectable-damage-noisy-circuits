@@ -1,0 +1,3 @@
+{"n": 4, "ruido": "amortiguamiento", "p": 0.1, "semilla": 403, "k": 1, "D_mixto": 0.17696473399788606, "seg": 1.33162260055542, "incidencias": 2}
+{"n": 4, "ruido": "amortiguamiento", "p": 0.1, "semilla": 403, "k": 4, "D_mixto": 0.2828157765179619, "seg": 169.0316207408905, "incidencias": 0}
+{"n": 4, "ruido": "amortiguamiento", "p": 0.1, "semilla": 403, "k": 8, "D_mixto": 0.39355845899128067, "seg": 202.17377829551697, "incidencias": 2}

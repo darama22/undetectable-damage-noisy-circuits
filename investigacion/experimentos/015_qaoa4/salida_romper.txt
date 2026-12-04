@@ -1,0 +1,5 @@
+(1) Lema 2: 0/72 violaciones
+(2) Lema 4: 0/36 violaciones
+(4) fidelidad con (|0101⟩+|1010⟩)/√2: 1.0000
+    41 correlaciones gratis de cualquier peso: máx |diferencia| = 2.27e-08; ⟨C⟩ pasa de -4.000 a +4.000
+IXIX: C 4.0

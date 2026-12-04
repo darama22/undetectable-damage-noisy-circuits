@@ -1,0 +1,20 @@
+{
+  "global_n2_L20": {
+    "atajo": 0.30464926649353447,
+    "seg_atajo": 0.0612330436706543,
+    "seg_capa_a_capa": 2.1163721084594727,
+    "err_max": 1.1895021356789215e-08
+  },
+  "global_n3_L6": {
+    "atajo": 0.7136983114361923,
+    "seg_atajo": 0.14020419120788574,
+    "seg_capa_a_capa": 10.276180267333984,
+    "err_max": 2.883884242521617e-09
+  },
+  "amortiguamiento_n2_L20_p0.1": {
+    "capa_mas_vulnerable": 19,
+    "D_max": 0.2566186486554478,
+    "D_min": 0.07040505373514441,
+    "capa_menos_vulnerable": 6
+  }
+}

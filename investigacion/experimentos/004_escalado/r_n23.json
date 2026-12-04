@@ -1,0 +1,1926 @@
+{
+ "L": 8,
+ "delta": 0.02,
+ "filas": [
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 1,
+   "D_mixto": 0.2024512106282837,
+   "seg": 0.1223142147064209,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 2,
+   "D_mixto": 0.23852700998305748,
+   "seg": 0.17051339149475098,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 3,
+   "D_mixto": 0.22106448211589397,
+   "seg": 0.1916649341583252,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 4,
+   "D_mixto": 0.23394975994311665,
+   "seg": 0.205610990524292,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 5,
+   "D_mixto": 0.2656119101240428,
+   "seg": 0.14342904090881348,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 6,
+   "D_mixto": 0.24256133980268665,
+   "seg": 0.1620180606842041,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 7,
+   "D_mixto": 0.26229723581603376,
+   "seg": 0.1283419132232666,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 8,
+   "D_mixto": 0.24935078057751858,
+   "seg": 0.20606756210327148,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 1,
+   "D_mixto": 0.47483169506695133,
+   "seg": 0.09096956253051758,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 2,
+   "D_mixto": 0.49521564847957067,
+   "seg": 0.14281702041625977,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 3,
+   "D_mixto": 0.5119703885694364,
+   "seg": 0.13631415367126465,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 4,
+   "D_mixto": 0.5436707275839692,
+   "seg": 0.12182927131652832,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 5,
+   "D_mixto": 0.5622688897261185,
+   "seg": 0.13401269912719727,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 6,
+   "D_mixto": 0.5630171030747504,
+   "seg": 0.1394650936126709,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 7,
+   "D_mixto": 0.5311367930313756,
+   "seg": 0.14528226852416992,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 8,
+   "D_mixto": 0.5308654320825272,
+   "seg": 0.15810441970825195,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 1,
+   "D_mixto": 0.3482671343310887,
+   "seg": 0.1192779541015625,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 2,
+   "D_mixto": 0.3590021278100692,
+   "seg": 0.16940784454345703,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 3,
+   "D_mixto": 0.3737719681536367,
+   "seg": 0.2599003314971924,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 4,
+   "D_mixto": 0.36866708548744176,
+   "seg": 0.29335832595825195,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 5,
+   "D_mixto": 0.37255985900666144,
+   "seg": 0.38903117179870605,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 6,
+   "D_mixto": 0.3579004552797058,
+   "seg": 0.47513675689697266,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 7,
+   "D_mixto": 0.3454165714874637,
+   "seg": 0.7094817161560059,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 8,
+   "D_mixto": 0.3598010485226518,
+   "seg": 0.5868546962738037,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 1,
+   "D_mixto": 0.12625894120971726,
+   "seg": 0.24750542640686035,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 2,
+   "D_mixto": 0.15948605793911555,
+   "seg": 0.333751916885376,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 3,
+   "D_mixto": 0.14390084740233744,
+   "seg": 0.2302079200744629,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 4,
+   "D_mixto": 0.15658865798400315,
+   "seg": 0.27472925186157227,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 5,
+   "D_mixto": 0.18720115375573454,
+   "seg": 0.3478848934173584,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 6,
+   "D_mixto": 0.17962979966225961,
+   "seg": 0.32642412185668945,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 7,
+   "D_mixto": 0.20647442384750758,
+   "seg": 0.7076349258422852,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 8,
+   "D_mixto": 0.18975150591053197,
+   "seg": 0.647113561630249,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 1,
+   "D_mixto": 0.23699142956305513,
+   "seg": 0.21132230758666992,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 2,
+   "D_mixto": 0.2559565481034098,
+   "seg": 0.3155043125152588,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 3,
+   "D_mixto": 0.27019078166344407,
+   "seg": 0.2563340663909912,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 4,
+   "D_mixto": 0.3009609967796071,
+   "seg": 0.3030531406402588,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 5,
+   "D_mixto": 0.32281220799418786,
+   "seg": 0.36981773376464844,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 6,
+   "D_mixto": 0.32381492921954314,
+   "seg": 0.2867472171783447,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 7,
+   "D_mixto": 0.28582806090493634,
+   "seg": 0.5224282741546631,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 8,
+   "D_mixto": 0.28598074667475476,
+   "seg": 0.6000144481658936,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 1,
+   "D_mixto": 0.1925009406511119,
+   "seg": 0.29053235054016113,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 2,
+   "D_mixto": 0.20388235650216757,
+   "seg": 0.3162088394165039,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 3,
+   "D_mixto": 0.2145844835830146,
+   "seg": 0.20415759086608887,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 4,
+   "D_mixto": 0.20765799263081808,
+   "seg": 0.2568936347961426,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 5,
+   "D_mixto": 0.21487021207125478,
+   "seg": 0.3349335193634033,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 6,
+   "D_mixto": 0.19762407550969857,
+   "seg": 0.36296582221984863,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 7,
+   "D_mixto": 0.1874173187987275,
+   "seg": 0.6698751449584961,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 8,
+   "D_mixto": 0.2004688166743675,
+   "seg": 0.6559975147247314,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 1,
+   "D_mixto": 0.21835080807275414,
+   "seg": 0.3427309989929199,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 2,
+   "D_mixto": 0.24792993278575626,
+   "seg": 0.3920576572418213,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 3,
+   "D_mixto": 0.2548285999941245,
+   "seg": 0.21831631660461426,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 4,
+   "D_mixto": 0.27208017332276935,
+   "seg": 0.25645971298217773,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 5,
+   "D_mixto": 0.31578643807030576,
+   "seg": 0.3536875247955322,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 6,
+   "D_mixto": 0.308141752563057,
+   "seg": 0.32616615295410156,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 7,
+   "D_mixto": 0.34266570897487564,
+   "seg": 0.6742098331451416,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 201,
+   "k": 8,
+   "D_mixto": 0.4136743720766627,
+   "seg": 0.651400089263916,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 1,
+   "D_mixto": 0.6445858153960489,
+   "seg": 0.17833256721496582,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 2,
+   "D_mixto": 0.6719414736785103,
+   "seg": 0.3090507984161377,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 3,
+   "D_mixto": 0.7208024391297878,
+   "seg": 0.2296769618988037,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 4,
+   "D_mixto": 0.7007384234319334,
+   "seg": 0.2548236846923828,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 5,
+   "D_mixto": 0.7814562560903602,
+   "seg": 0.3475368022918701,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 6,
+   "D_mixto": 0.7760899411927811,
+   "seg": 0.32817959785461426,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 7,
+   "D_mixto": 0.8038278803050631,
+   "seg": 0.6791970729827881,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 202,
+   "k": 8,
+   "D_mixto": 0.8355480563053553,
+   "seg": 0.7589726448059082,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 1,
+   "D_mixto": 0.4302596144772147,
+   "seg": 0.20501470565795898,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 2,
+   "D_mixto": 0.44541857900185955,
+   "seg": 0.2865591049194336,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 3,
+   "D_mixto": 0.4928141521941757,
+   "seg": 0.21778464317321777,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 4,
+   "D_mixto": 0.4699444774916022,
+   "seg": 0.25461554527282715,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 5,
+   "D_mixto": 0.43544143864258517,
+   "seg": 0.34690427780151367,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 6,
+   "D_mixto": 0.4287870536338848,
+   "seg": 0.4460420608520508,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 7,
+   "D_mixto": 0.3758590764801097,
+   "seg": 0.5020134449005127,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 203,
+   "k": 8,
+   "D_mixto": 0.409275190741233,
+   "seg": 0.6055405139923096,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 1,
+   "D_mixto": 0.1390519524463035,
+   "seg": 0.22331786155700684,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 2,
+   "D_mixto": 0.18118334961899785,
+   "seg": 0.3107743263244629,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 3,
+   "D_mixto": 0.2021100694964092,
+   "seg": 0.24869918823242188,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 4,
+   "D_mixto": 0.21831269793378988,
+   "seg": 0.2763173580169678,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 5,
+   "D_mixto": 0.295040204540325,
+   "seg": 0.3718404769897461,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 6,
+   "D_mixto": 0.31626917292866263,
+   "seg": 0.48848390579223633,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 7,
+   "D_mixto": 0.3552621036588359,
+   "seg": 0.5972974300384521,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 201,
+   "k": 8,
+   "D_mixto": 0.46850493778656316,
+   "seg": 0.5344784259796143,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 1,
+   "D_mixto": 0.43367421192465083,
+   "seg": 0.20088958740234375,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 2,
+   "D_mixto": 0.46468103045150944,
+   "seg": 0.2991046905517578,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 3,
+   "D_mixto": 0.5456233314882815,
+   "seg": 0.25786495208740234,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 4,
+   "D_mixto": 0.5023367269189856,
+   "seg": 0.29373598098754883,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 5,
+   "D_mixto": 0.6375707617404558,
+   "seg": 0.3737373352050781,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 6,
+   "D_mixto": 0.6558506650194498,
+   "seg": 0.5200583934783936,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 7,
+   "D_mixto": 0.7111211578152316,
+   "seg": 0.664600133895874,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 202,
+   "k": 8,
+   "D_mixto": 0.7043472801749179,
+   "seg": 0.48575806617736816,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 1,
+   "D_mixto": 0.282853104939157,
+   "seg": 0.20296120643615723,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 2,
+   "D_mixto": 0.2985235900099581,
+   "seg": 0.2886810302734375,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 3,
+   "D_mixto": 0.36751576984437756,
+   "seg": 0.2761533260345459,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 4,
+   "D_mixto": 0.33415755439058187,
+   "seg": 0.30314040184020996,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 5,
+   "D_mixto": 0.27891675286442585,
+   "seg": 0.4501199722290039,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 6,
+   "D_mixto": 0.29099440492090883,
+   "seg": 0.40856122970581055,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 7,
+   "D_mixto": 0.2971525721936337,
+   "seg": 0.6904463768005371,
+   "incidencias": 0
+  },
+  {
+   "n": 2,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 203,
+   "k": 8,
+   "D_mixto": 0.38043224775700746,
+   "seg": 0.49523282051086426,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 1,
+   "D_mixto": 0.7572552732071467,
+   "seg": 0.607440710067749,
+   "incidencias": 2
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 2,
+   "D_mixto": 0.7791835100866618,
+   "seg": 4.291480541229248,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 3,
+   "D_mixto": 0.7893607628335059,
+   "seg": 4.827786445617676,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 4,
+   "D_mixto": 0.7897388120148132,
+   "seg": 3.8532986640930176,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 5,
+   "D_mixto": 0.7786090259924233,
+   "seg": 3.2068932056427,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 6,
+   "D_mixto": 0.786328030216817,
+   "seg": 3.8964614868164062,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 7,
+   "D_mixto": 0.7838740230219762,
+   "seg": 4.254216194152832,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 8,
+   "D_mixto": 0.7744663089681896,
+   "seg": 4.3039140701293945,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 1,
+   "D_mixto": 0.43714340325637696,
+   "seg": 0.7488758563995361,
+   "incidencias": 2
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 2,
+   "D_mixto": 0.462914748619063,
+   "seg": 4.688733100891113,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 3,
+   "D_mixto": 0.4854475864609002,
+   "seg": 4.480107545852661,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 4,
+   "D_mixto": 0.4965588730179512,
+   "seg": 4.373815298080444,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 5,
+   "D_mixto": 0.49463551460589195,
+   "seg": 4.126604795455933,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 6,
+   "D_mixto": 0.49514547495264094,
+   "seg": 4.2989702224731445,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 7,
+   "D_mixto": 0.5163065148420257,
+   "seg": 4.4045796394348145,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 8,
+   "D_mixto": 0.5113788185030615,
+   "seg": 4.752957582473755,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 1,
+   "D_mixto": 0.45070722876733826,
+   "seg": 0.7875590324401855,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 2,
+   "D_mixto": 0.46978947859387665,
+   "seg": 4.4844231605529785,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 3,
+   "D_mixto": 0.49314169999389584,
+   "seg": 4.1527135372161865,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 4,
+   "D_mixto": 0.5051885824470987,
+   "seg": 3.7056801319122314,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 5,
+   "D_mixto": 0.5185020675051927,
+   "seg": 3.498645544052124,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 6,
+   "D_mixto": 0.5174807153817053,
+   "seg": 2.7144548892974854,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 7,
+   "D_mixto": 0.5100419723274366,
+   "seg": 3.82049298286438,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 8,
+   "D_mixto": 0.49810523309002025,
+   "seg": 3.3753483295440674,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 1,
+   "D_mixto": 0.29220495579660316,
+   "seg": 0.6208972930908203,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 2,
+   "D_mixto": 0.30810399655392184,
+   "seg": 3.1615583896636963,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 3,
+   "D_mixto": 0.3147532672986515,
+   "seg": 2.900925636291504,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 4,
+   "D_mixto": 0.315788498840032,
+   "seg": 2.1075451374053955,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 5,
+   "D_mixto": 0.3076686681523815,
+   "seg": 2.337066411972046,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 6,
+   "D_mixto": 0.31430524435697355,
+   "seg": 2.1472764015197754,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 7,
+   "D_mixto": 0.3115171406118305,
+   "seg": 2.066124677658081,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 8,
+   "D_mixto": 0.3036492408957815,
+   "seg": 2.7850911617279053,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 1,
+   "D_mixto": 0.17926853684777125,
+   "seg": 0.3883521556854248,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 2,
+   "D_mixto": 0.197582634469166,
+   "seg": 3.0108120441436768,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 3,
+   "D_mixto": 0.21399037497138493,
+   "seg": 2.3985724449157715,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 4,
+   "D_mixto": 0.2203004880800424,
+   "seg": 2.2403995990753174,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 5,
+   "D_mixto": 0.21692221752766028,
+   "seg": 3.0127084255218506,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 6,
+   "D_mixto": 0.21503210590749214,
+   "seg": 3.2547953128814697,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 7,
+   "D_mixto": 0.23036389444532768,
+   "seg": 2.2947607040405273,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 8,
+   "D_mixto": 0.22564479971195509,
+   "seg": 1.8005337715148926,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 1,
+   "D_mixto": 0.18044554505033905,
+   "seg": 0.3767540454864502,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 2,
+   "D_mixto": 0.19338375707872454,
+   "seg": 2.976086139678955,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 3,
+   "D_mixto": 0.21084033255286172,
+   "seg": 2.9692234992980957,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 4,
+   "D_mixto": 0.22159579166069795,
+   "seg": 2.9967122077941895,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 5,
+   "D_mixto": 0.23146503908844712,
+   "seg": 3.0896527767181396,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 6,
+   "D_mixto": 0.22954538295798213,
+   "seg": 2.910245180130005,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 7,
+   "D_mixto": 0.22273622474931895,
+   "seg": 2.174405574798584,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "local",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 8,
+   "D_mixto": 0.21385305380726435,
+   "seg": 2.3145885467529297,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 1,
+   "D_mixto": 0.9625498905133201,
+   "seg": 0.2365891933441162,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 2,
+   "D_mixto": 1.0161700383153462,
+   "seg": 1.3739829063415527,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 3,
+   "D_mixto": 1.062517852664203,
+   "seg": 1.3864080905914307,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 4,
+   "D_mixto": 1.0796052045606483,
+   "seg": 1.2710020542144775,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 5,
+   "D_mixto": 1.0639267973073825,
+   "seg": 1.888127088546753,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 6,
+   "D_mixto": 1.0548340719670135,
+   "seg": 1.965306043624878,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 7,
+   "D_mixto": 1.0549922563182836,
+   "seg": 2.1052122116088867,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 301,
+   "k": 8,
+   "D_mixto": 1.0473571393692496,
+   "seg": 3.4328360557556152,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 1,
+   "D_mixto": 0.560179910482087,
+   "seg": 0.3496079444885254,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 2,
+   "D_mixto": 0.6165309856885248,
+   "seg": 2.9751710891723633,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 3,
+   "D_mixto": 0.6467176486123994,
+   "seg": 3.0738747119903564,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 4,
+   "D_mixto": 0.6725670744561649,
+   "seg": 2.5430872440338135,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 5,
+   "D_mixto": 0.6901654540668574,
+   "seg": 2.7089345455169678,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 6,
+   "D_mixto": 0.687105948999662,
+   "seg": 2.730318307876587,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 7,
+   "D_mixto": 0.7059021605671686,
+   "seg": 3.034024953842163,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 302,
+   "k": 8,
+   "D_mixto": 0.7110692255010804,
+   "seg": 3.036101818084717,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 1,
+   "D_mixto": 0.5079463293134524,
+   "seg": 0.47913193702697754,
+   "incidencias": 2
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 2,
+   "D_mixto": 0.5330158491685123,
+   "seg": 3.5711591243743896,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 3,
+   "D_mixto": 0.5704482612974109,
+   "seg": 2.5295512676239014,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 4,
+   "D_mixto": 0.574173597884116,
+   "seg": 3.312852382659912,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 5,
+   "D_mixto": 0.5788267276354349,
+   "seg": 3.956555128097534,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 6,
+   "D_mixto": 0.5825715602631799,
+   "seg": 3.9703481197357178,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 7,
+   "D_mixto": 0.5912615028722449,
+   "seg": 3.970432758331299,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 303,
+   "k": 8,
+   "D_mixto": 0.5974505144731982,
+   "seg": 3.7249233722686768,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 1,
+   "D_mixto": 0.4768708592032085,
+   "seg": 0.8828308582305908,
+   "incidencias": 2
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 2,
+   "D_mixto": 0.5320203376322363,
+   "seg": 3.0682966709136963,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 3,
+   "D_mixto": 0.5803753341381848,
+   "seg": 4.118099212646484,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 4,
+   "D_mixto": 0.6065144261717905,
+   "seg": 3.828005313873291,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 5,
+   "D_mixto": 0.5905165365301211,
+   "seg": 4.137169599533081,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 6,
+   "D_mixto": 0.5907415533967513,
+   "seg": 4.247539520263672,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 7,
+   "D_mixto": 0.6070948474506989,
+   "seg": 4.14780330657959,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 301,
+   "k": 8,
+   "D_mixto": 0.6194551202857903,
+   "seg": 3.1092588901519775,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 1,
+   "D_mixto": 0.2833192113888517,
+   "seg": 0.43218207359313965,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 2,
+   "D_mixto": 0.34052985377642586,
+   "seg": 4.578741550445557,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 3,
+   "D_mixto": 0.3715424064780567,
+   "seg": 3.908670425415039,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 4,
+   "D_mixto": 0.39907470012356233,
+   "seg": 4.077316045761108,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 5,
+   "D_mixto": 0.4224137310040355,
+   "seg": 3.700084686279297,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 6,
+   "D_mixto": 0.4241154429412576,
+   "seg": 4.399821758270264,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 7,
+   "D_mixto": 0.4551513177948708,
+   "seg": 4.135873317718506,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 302,
+   "k": 8,
+   "D_mixto": 0.45971846958216234,
+   "seg": 4.222428321838379,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 1,
+   "D_mixto": 0.30449461453089843,
+   "seg": 0.5736403465270996,
+   "incidencias": 1
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 2,
+   "D_mixto": 0.3464626751316301,
+   "seg": 4.981419086456299,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 3,
+   "D_mixto": 0.37932111039936456,
+   "seg": 3.5398941040039062,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 4,
+   "D_mixto": 0.3896762209175475,
+   "seg": 2.766986846923828,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 5,
+   "D_mixto": 0.3687509998882405,
+   "seg": 2.523345947265625,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 6,
+   "D_mixto": 0.3775659302192005,
+   "seg": 2.190579652786255,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 7,
+   "D_mixto": 0.42266533383829336,
+   "seg": 2.3638827800750732,
+   "incidencias": 0
+  },
+  {
+   "n": 3,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 303,
+   "k": 8,
+   "D_mixto": 0.462048738180869,
+   "seg": 3.439199447631836,
+   "incidencias": 0
+  }
+ ]
+}

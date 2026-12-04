@@ -1,0 +1,96 @@
+{
+ "L": 8,
+ "delta": 0.02,
+ "filas": [
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 401,
+   "k": 1,
+   "D_mixto": 0.5329508788024848,
+   "seg": 0.7527017593383789,
+   "incidencias": 1
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 401,
+   "k": 4,
+   "D_mixto": 0.6343118439866333,
+   "seg": 100.73984003067017,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 401,
+   "k": 8,
+   "D_mixto": 0.6634516859678264,
+   "seg": 351.6703977584839,
+   "incidencias": 2
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 402,
+   "k": 1,
+   "D_mixto": 0.42837893161384216,
+   "seg": 0.8532769680023193,
+   "incidencias": 2
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 402,
+   "k": 4,
+   "D_mixto": 0.5507669970083415,
+   "seg": 57.63343262672424,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 402,
+   "k": 8,
+   "D_mixto": 0.6112033319467824,
+   "seg": 101.54200029373169,
+   "incidencias": 2
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 403,
+   "k": 1,
+   "D_mixto": 0.5235721228328507,
+   "seg": 0.5121574401855469,
+   "incidencias": 1
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 403,
+   "k": 4,
+   "D_mixto": 0.604786193845408,
+   "seg": 41.754982709884644,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.05,
+   "semilla": 403,
+   "k": 8,
+   "D_mixto": 0.6501705602734005,
+   "seg": 40.11402988433838,
+   "incidencias": 2
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+(a) tipo ruido L | mediana D*/|⟨O⟩| | señal |⟨O⟩| media | D* medio | circuitos con |⟨O⟩| < D*
+haar local 8 | 9.98 | 0.0221 | 0.1969 | 5 / 5
+haar local 16 | 13.22 | 0.0044 | 0.0378 | 5 / 5
+haar local 24 | 6.49 | 0.0007 | 0.0060 | 5 / 5
+haar amortiguamiento 8 | 7.85 | 0.0399 | 0.4372 | 5 / 5
+haar amortiguamiento 16 | 8.60 | 0.0407 | 0.3054 | 5 / 5
+haar amortiguamiento 24 | 8.65 | 0.0200 | 0.2279 | 5 / 5
+ladrillo local 8 | 5.73 | 0.0527 | 0.2920 | 5 / 5
+ladrillo local 16 | 11.46 | 0.0057 | 0.0525 | 5 / 5
+ladrillo local 24 | 66.97 | 0.0006 | 0.0096 | 5 / 5
+ladrillo amortiguamiento 8 | 6.86 | 0.0711 | 0.5035 | 5 / 5
+ladrillo amortiguamiento 16 | 18.25 | 0.0223 | 0.2766 | 5 / 5
+ladrillo amortiguamiento 24 | 8.83 | 0.0255 | 0.2502 | 5 / 5
+(b) ruido global, mitigación por reescalado: daño sobre el valor corregido D₀(δ/η^L)
+  semilla 1: L=8: δ/η^L=0.046 → D=0.3544, corregido 0.823; L=16: δ/η^L=0.108 → D=0.1938, corregido 1.046; L=24: δ/η^L=0.251 → D=0.0993, corregido 1.245; L=40: δ/η^L=1.353 → D=0.0160, corregido 1.081
+  semilla 2: L=8: δ/η^L=0.046 → D=0.3855, corregido 0.896; L=16: δ/η^L=0.108 → D=0.2280, corregido 1.230; L=24: δ/η^L=0.251 → D=0.0672, corregido 0.843; L=40: δ/η^L=1.353 → D=0.0189, corregido 1.276
+  semilla 3: L=8: δ/η^L=0.046 → D=0.4994, corregido 1.160; L=16: δ/η^L=0.108 → D=0.2067, corregido 1.115; L=24: δ/η^L=0.251 → D=0.1016, corregido 1.274; L=40: δ/η^L=1.353 → D=0.0203, corregido 1.370
+  semilla 4: L=8: δ/η^L=0.046 → D=0.3549, corregido 0.824; L=16: δ/η^L=0.108 → D=0.1772, corregido 0.956; L=24: δ/η^L=0.251 → D=0.1061, corregido 1.331; L=40: δ/η^L=1.353 → D=0.0223, corregido 1.511
+  semilla 5: L=8: δ/η^L=0.046 → D=0.4650, corregido 1.080; L=16: δ/η^L=0.108 → D=0.2950, corregido 1.592; L=24: δ/η^L=0.251 → D=0.0913, corregido 1.144; L=40: δ/η^L=1.353 → D=0.0176, corregido 1.188

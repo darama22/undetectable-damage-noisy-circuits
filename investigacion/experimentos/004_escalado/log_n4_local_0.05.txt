@@ -1,0 +1,9 @@
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 401, "k": 1, "D_mixto": 0.36727139723996627, "seg": 1.0770621299743652, "incidencias": 2}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 401, "k": 4, "D_mixto": 0.413263759453533, "seg": 109.46902990341187, "incidencias": 0}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 401, "k": 8, "D_mixto": 0.41597165721258955, "seg": 77.76068186759949, "incidencias": 2}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 402, "k": 1, "D_mixto": 0.30427478991456436, "seg": 1.3277485370635986, "incidencias": 1}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 402, "k": 4, "D_mixto": 0.37260313752023816, "seg": 99.1979329586029, "incidencias": 0}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 402, "k": 8, "D_mixto": 0.3926765176833128, "seg": 37.45283842086792, "incidencias": 2}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 403, "k": 1, "D_mixto": 0.35263802465528377, "seg": 2.4130947589874268, "incidencias": 2}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 403, "k": 4, "D_mixto": 0.4085888665392313, "seg": 82.00022554397583, "incidencias": 0}
+{"n": 4, "ruido": "local", "p": 0.05, "semilla": 403, "k": 8, "D_mixto": 0.42826871534899524, "seg": 48.16576957702637, "incidencias": 2}

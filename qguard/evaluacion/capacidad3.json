@@ -1,0 +1,281 @@
+{
+  "filas": [
+    {
+      "ruido": "global",
+      "p": 0.05,
+      "semilla": 1,
+      "base": 0.6830638739427046,
+      "azar_1_prueba": 0.6305131282915778,
+      "mejor_1_prueba": 0.5718268316789743,
+      "gratis": 0.4877852015017112,
+      "qguard_gratis_mas_1": 0.2705539318837454,
+      "prueba_extra": [
+        "XY"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "global",
+      "p": 0.05,
+      "semilla": 2,
+      "base": 0.6777690062265276,
+      "azar_1_prueba": 0.5560153213359761,
+      "mejor_1_prueba": 0.3546007876184849,
+      "gratis": 0.38758485328158676,
+      "qguard_gratis_mas_1": 0.17798175940056993,
+      "prueba_extra": [
+        "YX"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "global",
+      "p": 0.05,
+      "semilla": 3,
+      "base": 0.7424417826627796,
+      "azar_1_prueba": 0.6394576970188608,
+      "mejor_1_prueba": 0.4490109247544967,
+      "gratis": 0.15789289221781322,
+      "qguard_gratis_mas_1": 0.09882895778737558,
+      "prueba_extra": [
+        "XZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "global",
+      "p": 0.1,
+      "semilla": 1,
+      "base": 0.4572586742395722,
+      "azar_1_prueba": 0.43251458289836636,
+      "mejor_1_prueba": 0.4013184747338839,
+      "gratis": 0.33634546502771046,
+      "qguard_gratis_mas_1": 0.24365491191844216,
+      "prueba_extra": [
+        "XY"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "global",
+      "p": 0.1,
+      "semilla": 2,
+      "base": 0.45376672328252154,
+      "azar_1_prueba": 0.38900042783855215,
+      "mejor_1_prueba": 0.281242421389581,
+      "gratis": 0.2806693532091828,
+      "qguard_gratis_mas_1": 0.16836820716015674,
+      "prueba_extra": [
+        "YX"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "global",
+      "p": 0.1,
+      "semilla": 3,
+      "base": 0.49259757916206914,
+      "azar_1_prueba": 0.4319041027689411,
+      "mejor_1_prueba": 0.30880085285364184,
+      "gratis": 0.12183635454980296,
+      "qguard_gratis_mas_1": 0.0851915645824453,
+      "prueba_extra": [
+        "XZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "local",
+      "p": 0.05,
+      "semilla": 1,
+      "base": 0.6288715149378277,
+      "azar_1_prueba": 0.5915432843183248,
+      "mejor_1_prueba": 0.5607007431544339,
+      "gratis": 0.4601680094663177,
+      "qguard_gratis_mas_1": 0.36730051492506305,
+      "prueba_extra": [
+        "YZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "local",
+      "p": 0.05,
+      "semilla": 2,
+      "base": 0.5512700291103637,
+      "azar_1_prueba": 0.4846220730786612,
+      "mejor_1_prueba": 0.3895239810517885,
+      "gratis": 0.38371955958898585,
+      "qguard_gratis_mas_1": 0.25785856126721607,
+      "prueba_extra": [
+        "ZY"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "local",
+      "p": 0.05,
+      "semilla": 3,
+      "base": 0.668409866967128,
+      "azar_1_prueba": 0.6014178828932039,
+      "mejor_1_prueba": 0.4466563433584174,
+      "gratis": 0.22992661707430057,
+      "qguard_gratis_mas_1": 0.20840272228123688,
+      "prueba_extra": [
+        "XZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "local",
+      "p": 0.1,
+      "semilla": 1,
+      "base": 0.3799275335073367,
+      "azar_1_prueba": 0.3667698342148803,
+      "mejor_1_prueba": 0.35941795466118764,
+      "gratis": 0.29919037830276807,
+      "qguard_gratis_mas_1": 0.2653142636450064,
+      "prueba_extra": [
+        "YZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "local",
+      "p": 0.1,
+      "semilla": 2,
+      "base": 0.3036242470597882,
+      "azar_1_prueba": 0.28475587098680494,
+      "mejor_1_prueba": 0.2652727177426627,
+      "gratis": 0.2636694616920213,
+      "qguard_gratis_mas_1": 0.22582859063512514,
+      "prueba_extra": [
+        "ZY"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "local",
+      "p": 0.1,
+      "semilla": 3,
+      "base": 0.37852736980475066,
+      "azar_1_prueba": 0.3500912827702902,
+      "mejor_1_prueba": 0.2794289585580997,
+      "gratis": 0.21013354418425295,
+      "qguard_gratis_mas_1": 0.19310616658147933,
+      "prueba_extra": [
+        "XZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "amortiguamiento",
+      "p": 0.05,
+      "semilla": 1,
+      "base": 0.793265552653623,
+      "azar_1_prueba": 0.7637431744030572,
+      "mejor_1_prueba": 0.7302824960221753,
+      "gratis": 0.6124029112195677,
+      "qguard_gratis_mas_1": 0.5205195689645356,
+      "prueba_extra": [
+        "YZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "amortiguamiento",
+      "p": 0.05,
+      "semilla": 2,
+      "base": 0.6699081799201615,
+      "azar_1_prueba": 0.5979133022820567,
+      "mejor_1_prueba": 0.5151276325750296,
+      "gratis": 0.44309176414397305,
+      "qguard_gratis_mas_1": 0.317410310097718,
+      "prueba_extra": [
+        "ZY"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "amortiguamiento",
+      "p": 0.05,
+      "semilla": 3,
+      "base": 0.9126998766872507,
+      "azar_1_prueba": 0.8323466145370395,
+      "mejor_1_prueba": 0.6000236287654308,
+      "gratis": 0.40330976382542183,
+      "qguard_gratis_mas_1": 0.3423630978471671,
+      "prueba_extra": [
+        "XZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "amortiguamiento",
+      "p": 0.1,
+      "semilla": 1,
+      "base": 0.6540535142293494,
+      "azar_1_prueba": 0.628134187907595,
+      "mejor_1_prueba": 0.5599502268055129,
+      "gratis": 0.5619068426373381,
+      "qguard_gratis_mas_1": 0.5228996709921964,
+      "prueba_extra": [
+        "YZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "amortiguamiento",
+      "p": 0.1,
+      "semilla": 2,
+      "base": 0.46003963840044304,
+      "azar_1_prueba": 0.43140339111970905,
+      "mejor_1_prueba": 0.3378950951383579,
+      "gratis": 0.33253344740848,
+      "qguard_gratis_mas_1": 0.2867201415260144,
+      "prueba_extra": [
+        "ZY"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    },
+    {
+      "ruido": "amortiguamiento",
+      "p": 0.1,
+      "semilla": 3,
+      "base": 0.6811181496209955,
+      "azar_1_prueba": 0.6475427943279599,
+      "mejor_1_prueba": 0.5047023496816337,
+      "gratis": 0.5181614861049058,
+      "qguard_gratis_mas_1": 0.417228013391867,
+      "prueba_extra": [
+        "XZ"
+      ],
+      "shots_qguard": 90000,
+      "shots_base": 67500
+    }
+  ],
+  "reduccion_media_%": {
+    "azar_1_prueba": 8.62008390041067,
+    "mejor_1_prueba": 24.48686470510532,
+    "gratis": 37.21717030573306,
+    "qguard_gratis_mas_1": 51.52834786246547
+  },
+  "seg": 133.22211027145386
+}

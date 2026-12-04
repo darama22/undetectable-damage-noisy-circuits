@@ -1,0 +1,6 @@
+n2_amortiguamiento_0.05 XX 0.777 YY 0.741 capa peor base [8, 5, 5] gratis [8, 8, 7]
+n2_amortiguamiento_0.1 XX 0.597 YY 0.582 capa peor base [8, 8, 5] gratis [8, 8, 5]
+n2_global_0.05 XX 0.684 YY 0.618 capa peor base [6, 7, 7] gratis [7, 7, 8]
+n2_global_0.1 XX 0.459 YY 0.422 capa peor base [4, 6, 6] gratis [7, 4, 7]
+n2_local_0.05 XX 0.603 YY 0.562 capa peor base [4, 3, 8] gratis [4, 2, 8]
+n2_local_0.1 XX 0.35 YY 0.335 capa peor base [4, 3, 7] gratis [4, 2, 8]

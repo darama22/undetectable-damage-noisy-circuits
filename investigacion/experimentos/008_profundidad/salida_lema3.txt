@@ -1,0 +1,4 @@
+Lema 3 con ruido local: 0 violaciones de 90; D/cota entre 0.0103 y 0.1371
+L=8: cota 2.2778; max D observado 0.3122
+L=16: cota 0.9805; max D observado 0.0703
+L=24: cota 0.4221; max D observado 0.0111

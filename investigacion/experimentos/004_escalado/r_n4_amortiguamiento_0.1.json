@@ -1,0 +1,96 @@
+{
+ "L": 8,
+ "delta": 0.02,
+ "filas": [
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 401,
+   "k": 1,
+   "D_mixto": 0.2503979859745833,
+   "seg": 0.7611532211303711,
+   "incidencias": 1
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 401,
+   "k": 4,
+   "D_mixto": 0.34575584367798107,
+   "seg": 105.3285186290741,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 401,
+   "k": 8,
+   "D_mixto": 0.4032045260563947,
+   "seg": 108.6241512298584,
+   "incidencias": 2
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 402,
+   "k": 1,
+   "D_mixto": 0.1919251324863369,
+   "seg": 1.657348394393921,
+   "incidencias": 2
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 402,
+   "k": 4,
+   "D_mixto": 0.3020698545945857,
+   "seg": 93.926034450531,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 402,
+   "k": 8,
+   "D_mixto": 0.39463986863248557,
+   "seg": 239.53622961044312,
+   "incidencias": 1
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 403,
+   "k": 1,
+   "D_mixto": 0.24696250410439435,
+   "seg": 0.8037128448486328,
+   "incidencias": 2
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 403,
+   "k": 4,
+   "D_mixto": 0.32049045473651805,
+   "seg": 43.60175132751465,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 403,
+   "k": 8,
+   "D_mixto": 0.3851275816098829,
+   "seg": 60.30128335952759,
+   "incidencias": 2
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+semilla 1: base 0.4573  gratis 0.3363  mejor única (0.4013184747338839, '+ZY')  (30s)
+semilla 2: base 0.4538  gratis 0.2807  mejor única (0.281242421389581, '+YX')  (59s)
+semilla 3: base 0.4926  gratis 0.1218  mejor única (0.30880085285364184, '+XZ')  (86s)

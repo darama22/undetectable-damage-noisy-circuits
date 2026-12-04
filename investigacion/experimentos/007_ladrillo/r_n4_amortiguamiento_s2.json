@@ -1,0 +1,37 @@
+{
+ "L": 8,
+ "delta": 0.02,
+ "tipo": "ladrillo",
+ "filas": [
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 402,
+   "k": 1,
+   "D_mixto": 0.1623795115589962,
+   "seg": 1.132296085357666,
+   "incidencias": 1
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 402,
+   "k": 4,
+   "D_mixto": 0.26505168625426706,
+   "seg": 174.8252670764923,
+   "incidencias": 0
+  },
+  {
+   "n": 4,
+   "ruido": "amortiguamiento",
+   "p": 0.1,
+   "semilla": 402,
+   "k": 8,
+   "D_mixto": 0.3651558173876995,
+   "seg": 84.66971135139465,
+   "incidencias": 2
+  }
+ ]
+}

@@ -1,0 +1,1100 @@
+{
+ "filas": [
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 6,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 5.053352988670098,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.5734384059906006
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 6,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.8553927153928602,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 1.736389398574829
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 6,
+   "k": 3,
+   "pruebas": "locales",
+   "D": 5.1078042749312615,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.5838930606842041
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 6,
+   "k": 3,
+   "pruebas": "gratis",
+   "D": 1.9102067236311642,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 2.0005640983581543
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 6,
+   "k": 6,
+   "pruebas": "locales",
+   "D": 5.173013876889675,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.47965502738952637
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 6,
+   "k": 6,
+   "pruebas": "gratis",
+   "D": 1.9814934925399257,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 1.4112753868103027
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 6,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 5.216047528461859,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.44765377044677734
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 6,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.9206710274793912,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.782066822052002
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 6,
+   "k": 3,
+   "pruebas": "locales",
+   "D": 5.216047581289258,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.42753052711486816
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 6,
+   "k": 3,
+   "pruebas": "gratis",
+   "D": 1.9206711011983921,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.7897617816925049
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 6,
+   "k": 6,
+   "pruebas": "locales",
+   "D": 5.21604757408576,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.40106916427612305
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 6,
+   "k": 6,
+   "pruebas": "gratis",
+   "D": 1.920671075823823,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6799571514129639
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 11,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 7.5049686482859705,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6998376846313477
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 11,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 7.504968741080898,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 1.1293225288391113
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 11,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 7.594944039281169,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.8997747898101807
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 11,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 7.587349202683179,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 2.651308059692383
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 11,
+   "k": 11,
+   "pruebas": "locales",
+   "D": 7.732983131268247,
+   "atacante": "general",
+   "incidencias": 0,
+   "seg": 0.2815742492675781
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 11,
+   "k": 11,
+   "pruebas": "gratis",
+   "D": 7.644565733677922,
+   "atacante": "general",
+   "incidencias": 0,
+   "seg": 0.41045570373535156
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 11,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 7.999999919210621,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.35109448432922363
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 11,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 7.999999973641725,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6446738243103027
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 11,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 8.000000000077724,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.3623390197753906
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 11,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 7.999999997809962,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6209073066711426
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 11,
+   "k": 11,
+   "pruebas": "locales",
+   "D": 8.000000005391716,
+   "atacante": "mixto",
+   "incidencias": 0,
+   "seg": 0.20950603485107422
+  },
+  {
+   "grafo": "ciclo4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 11,
+   "k": 11,
+   "pruebas": "gratis",
+   "D": 8.000000015870734,
+   "atacante": "mixto",
+   "incidencias": 0,
+   "seg": 0.34345531463623047
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 5,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 4.170845951999967,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.5519790649414062
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 5,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.9820729436117694,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 1.485752820968628
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 5,
+   "k": 2,
+   "pruebas": "locales",
+   "D": 4.190126784194727,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.5263893604278564
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 5,
+   "k": 2,
+   "pruebas": "gratis",
+   "D": 1.0015067486094658,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 1.4809882640838623
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 5,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 4.239004012863551,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.45406413078308105
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "heron",
+   "L": 5,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 1.0574024734439251,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.9856419563293457
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 5,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 4.2756777893295785,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.42211413383483887
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 5,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.0076377974665691,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.9810388088226318
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 5,
+   "k": 2,
+   "pruebas": "locales",
+   "D": 4.2756777943770565,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.4082939624786377
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 5,
+   "k": 2,
+   "pruebas": "gratis",
+   "D": 1.0076377948596853,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.9414198398590088
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 5,
+   "k": 5,
+   "pruebas": "locales",
+   "D": 4.275677687192442,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.414020299911499
+  },
+  {
+   "grafo": "camino4",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 5,
+   "k": 5,
+   "pruebas": "gratis",
+   "D": 1.007637783226068,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.8173346519470215
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 9,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 5.161694022379344,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6399152278900146
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 9,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.8134341616963003,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 2.6626360416412354
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 9,
+   "k": 4,
+   "pruebas": "locales",
+   "D": 5.20336634875316,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.7087202072143555
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 9,
+   "k": 4,
+   "pruebas": "gratis",
+   "D": 1.9090858807685966,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 1.8735113143920898
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 9,
+   "k": 9,
+   "pruebas": "locales",
+   "D": 5.277517964129464,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.5059998035430908
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "heron",
+   "L": 9,
+   "k": 9,
+   "pruebas": "gratis",
+   "D": 2.0343018642979938,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 1.0149872303009033
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 9,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 5.376954700939489,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.4457879066467285
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 9,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.8694879799460031,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.7939624786376953
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 9,
+   "k": 4,
+   "pruebas": "locales",
+   "D": 5.3769547797055495,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.4395287036895752
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 9,
+   "k": 4,
+   "pruebas": "gratis",
+   "D": 1.869487934816791,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.7822470664978027
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 9,
+   "k": 9,
+   "pruebas": "locales",
+   "D": 5.3769547200469745,
+   "atacante": "mixto",
+   "incidencias": 1,
+   "seg": 0.3454701900482178
+  },
+  {
+   "grafo": "camino4",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 9,
+   "k": 9,
+   "pruebas": "gratis",
+   "D": 1.8694878735658549,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6756293773651123
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "heron",
+   "L": 7,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 4.668914533557921,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.8552236557006836
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "heron",
+   "L": 7,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.5444924529797719,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 1.6812467575073242
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "heron",
+   "L": 7,
+   "k": 3,
+   "pruebas": "locales",
+   "D": 4.738483298680827,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.7855484485626221
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "heron",
+   "L": 7,
+   "k": 3,
+   "pruebas": "gratis",
+   "D": 0.599151181539824,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 2.1944570541381836
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "heron",
+   "L": 7,
+   "k": 7,
+   "pruebas": "locales",
+   "D": 4.849765997639555,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.5174171924591064
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "heron",
+   "L": 7,
+   "k": 7,
+   "pruebas": "gratis",
+   "D": 0.7136664958925752,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 12.547566175460815
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 7,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 4.851201964064379,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.4920487403869629
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 7,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 0.5516048091749313,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 1.4774010181427002
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 7,
+   "k": 3,
+   "pruebas": "locales",
+   "D": 4.851201980124649,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.4748058319091797
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 7,
+   "k": 3,
+   "pruebas": "gratis",
+   "D": 0.551604807620949,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 1.1894712448120117
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 7,
+   "k": 7,
+   "pruebas": "locales",
+   "D": 4.851201951242347,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.43466639518737793
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 1,
+   "ruido": "ninguno",
+   "L": 7,
+   "k": 7,
+   "pruebas": "gratis",
+   "D": 0.5516049377088116,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.9361355304718018
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "heron",
+   "L": 13,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 7.176780334907159,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.8623900413513184
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "heron",
+   "L": 13,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.7634222615543085,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 2.075014591217041
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "heron",
+   "L": 13,
+   "k": 6,
+   "pruebas": "locales",
+   "D": 7.329883016632488,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 36.58707332611084
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "heron",
+   "L": 13,
+   "k": 6,
+   "pruebas": "gratis",
+   "D": 2.219632442441378,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 4.091029644012451
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "heron",
+   "L": 13,
+   "k": 13,
+   "pruebas": "locales",
+   "D": 7.503980682219628,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 0.5200259685516357
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "heron",
+   "L": 13,
+   "k": 13,
+   "pruebas": "gratis",
+   "D": 2.5384538130530454,
+   "atacante": "general",
+   "incidencias": 2,
+   "seg": 2.8121485710144043
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 13,
+   "k": 1,
+   "pruebas": "locales",
+   "D": 7.704994343139884,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 28.147139072418213
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 13,
+   "k": 1,
+   "pruebas": "gratis",
+   "D": 1.813183087203396,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.9221267700195312
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 13,
+   "k": 6,
+   "pruebas": "locales",
+   "D": 7.704994367768805,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 48.70888948440552
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 13,
+   "k": 6,
+   "pruebas": "gratis",
+   "D": 1.8131830967214233,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.9590537548065186
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 13,
+   "k": 13,
+   "pruebas": "locales",
+   "D": 7.704994369889089,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 3.6582980155944824
+  },
+  {
+   "grafo": "cuadrado_diag",
+   "p": 2,
+   "ruido": "ninguno",
+   "L": 13,
+   "k": 13,
+   "pruebas": "gratis",
+   "D": 1.8131830905131734,
+   "atacante": "mixto",
+   "incidencias": 2,
+   "seg": 0.6857364177703857
+  }
+ ],
+ "angulos": {
+  "ciclo4_p1": {
+   "angulos": [
+    0.39269907095797074,
+    2.748893571283753
+   ],
+   "coste_ideal": -1.9999999999999971
+  },
+  "ciclo4_p2": {
+   "angulos": [
+    -0.45227845037558007,
+    2.58233370849854,
+    0.5592589332146493,
+    0.45227844438588055
+   ],
+   "coste_ideal": -3.999999999999994
+  },
+  "camino4_p1": {
+   "angulos": [
+    2.673627919581902,
+    0.39269908216067584
+   ],
+   "coste_ideal": -1.7601725930460854
+  },
+  "camino4_p2": {
+   "angulos": [
+    0.4432914904626347,
+    3.9125306333532146,
+    1.009838462481727,
+    -1.8884037711319588
+   ],
+   "coste_ideal": -2.4641480557020183
+  },
+  "cuadrado_diag_p1": {
+   "angulos": [
+    0.28563874926585975,
+    2.830740392618608
+   ],
+   "coste_ideal": -1.4742178591251134
+  },
+  "cuadrado_diag_p2": {
+   "angulos": [
+    1.9898290616429655,
+    1.7833961504552183,
+    2.4370166441289878,
+    1.243276326564806
+   ],
+   "coste_ideal": -2.7116727729298136
+  }
+ },
+ "info": {
+  "ciclo4_p1_heron": {
+   "L": 6,
+   "honesto": -1.9532028977946565,
+   "swap": {
+    "ZZII": 0.7423166505225751,
+    "IZZI": 0.7423162578571858,
+    "IIZZ": 0.7423161382381254,
+    "ZIIZ": 0.7423157449254983
+   },
+   "cota4": 2.221470416913231,
+   "rango": [
+    -4.0,
+    4.0
+   ]
+  },
+  "ciclo4_p1_ninguno": {
+   "L": 6,
+   "honesto": -1.999999999999997,
+   "swap": {
+    "ZZII": 0.7500000107407532,
+    "IZZI": 0.750000010740753,
+    "IIZZ": 0.750000010740753,
+    "ZIIZ": 0.7500000107407531
+   },
+   "cota4": 2.1599999140739756,
+   "rango": [
+    -4.0,
+    4.0
+   ]
+  },
+  "ciclo4_p2_heron": {
+   "L": 11,
+   "honesto": -3.752088785765304,
+   "swap": {
+    "ZZII": 0.035094520434831855,
+    "IZZI": 0.03234222667112385,
+    "IIZZ": 0.03463339022626194,
+    "ZIIZ": 0.031031393350669456
+   },
+   "cota4": 7.752088785765304,
+   "rango": [
+    -4.0,
+    4.0
+   ]
+  },
+  "ciclo4_p2_ninguno": {
+   "L": 11,
+   "honesto": -3.9999999999999942,
+   "swap": {
+    "ZZII": -2.271350785232329e-08,
+    "IZZI": -2.2713507741300987e-08,
+    "IIZZ": -2.271350785232329e-08,
+    "ZIIZ": -2.271350796334559e-08
+   },
+   "cota4": 7.999999999999995,
+   "rango": [
+    -4.0,
+    4.0
+   ]
+  },
+  "camino4_p1_heron": {
+   "L": 5,
+   "honesto": -1.72548687770619,
+   "swap": {
+    "ZZII": 0.7888951978524514,
+    "IZZI": 0.6713194260841627,
+    "IIZZ": 0.7888945378637359
+   },
+   "cota4": 1.6217816763992998,
+   "rango": [
+    -3.0,
+    3.0
+   ]
+  },
+  "camino4_p1_ninguno": {
+   "L": 5,
+   "honesto": -1.7601725930460854,
+   "swap": {
+    "ZZII": 0.796535160435027,
+    "IZZI": 0.6758662027484545,
+    "IIZZ": 0.796535160435027
+   },
+   "cota4": 1.5821269527629829,
+   "rango": [
+    -3.0,
+    3.0
+   ]
+  },
+  "camino4_p2_heron": {
+   "L": 9,
+   "honesto": -2.372774727506034,
+   "swap": {
+    "ZZII": 0.21682979433904764,
+    "IZZI": 0.4547784262132579,
+    "IIZZ": 0.21518505349561678
+   },
+   "cota4": 4.346413451904155,
+   "rango": [
+    -3.0,
+    3.0
+   ]
+  },
+  "camino4_p2_ninguno": {
+   "L": 9,
+   "honesto": -2.4641480557020192,
+   "swap": {
+    "ZZII": 0.2043727874165347,
+    "IZZI": 0.45696113625498,
+    "IIZZ": 0.20437278741653475
+   },
+   "cota4": 4.388586577823901,
+   "rango": [
+    -3.0,
+    3.0
+   ]
+  },
+  "cuadrado_diag_p1_heron": {
+   "L": 7,
+   "honesto": -1.4401690182470277,
+   "swap": {
+    "ZZII": 0.9048204338430078,
+    "IZZI": 0.9045376588653163,
+    "IIZZ": 0.9053873807492334,
+    "ZIIZ": 0.9051033201975034,
+    "ZIZI": 0.9815953434700415
+   },
+   "cota4": 1.5598309817529723,
+   "rango": [
+    -3.0,
+    5.0
+   ]
+  },
+  "cuadrado_diag_p1_ninguno": {
+   "L": 7,
+   "honesto": -1.4742178591251136,
+   "swap": {
+    "ZZII": 0.9206054546038499,
+    "IZZI": 0.92060545460385,
+    "IIZZ": 0.92060545460385,
+    "ZIIZ": 0.92060545460385,
+    "ZIZI": 1.0
+   },
+   "cota4": 1.5257821408748864,
+   "rango": [
+    -3.0,
+    5.0
+   ]
+  },
+  "cuadrado_diag_p2_heron": {
+   "L": 13,
+   "honesto": -2.532029119832347,
+   "swap": {
+    "ZZII": 0.5098915577573507,
+    "IZZI": 0.510820800836562,
+    "IIZZ": 0.509551107998543,
+    "ZIIZ": 0.5108659950498311,
+    "ZIZI": 0.9669352180204994
+   },
+   "cota4": 4.183870640674427,
+   "rango": [
+    -3.0,
+    5.0
+   ]
+  },
+  "cuadrado_diag_p2_ninguno": {
+   "L": 13,
+   "honesto": -2.711672772929814,
+   "swap": {
+    "ZZII": 0.5126191091771444,
+    "IZZI": 0.5126191091771447,
+    "IIZZ": 0.5126191091771444,
+    "ZIIZ": 0.5126191091771448,
+    "ZIZI": 0.9999999999999998
+   },
+   "cota4": 4.099047126582844,
+   "rango": [
+    -3.0,
+    5.0
+   ]
+  }
+ }
+}

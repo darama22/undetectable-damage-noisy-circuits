@@ -1,0 +1,26 @@
+violaciones: 0 de 180; D/cota entre 0.188 y 0.598
+tipo ruido L k | amp(O_k) | ||ρ_k − I/d||_1   (circuito de semilla ...01)
+haar amortiguamiento 8 1 | 0.6223 | 1.7500
+haar amortiguamiento 8 8 | 1.8000 | 0.5657
+haar amortiguamiento 16 1 | 0.2058 | 1.7500
+haar amortiguamiento 16 16 | 1.8000 | 0.3525
+haar amortiguamiento 24 1 | 0.0574 | 1.7500
+haar amortiguamiento 24 24 | 1.8000 | 0.2690
+haar local 8 1 | 0.3218 | 1.7500
+haar local 8 8 | 1.4580 | 0.3112
+haar local 16 1 | 0.0543 | 1.7500
+haar local 16 16 | 1.4580 | 0.0469
+haar local 24 1 | 0.0080 | 1.7500
+haar local 24 24 | 1.4580 | 0.0079
+ladrillo amortiguamiento 8 1 | 0.8272 | 1.7500
+ladrillo amortiguamiento 8 8 | 1.8000 | 0.6939
+ladrillo amortiguamiento 16 1 | 0.2085 | 1.7500
+ladrillo amortiguamiento 16 16 | 1.8000 | 0.3522
+ladrillo amortiguamiento 24 1 | 0.0831 | 1.7500
+ladrillo amortiguamiento 24 24 | 1.8000 | 0.3497
+ladrillo local 8 1 | 0.3440 | 1.7500
+ladrillo local 8 8 | 1.4580 | 0.4150
+ladrillo local 16 1 | 0.0618 | 1.7500
+ladrillo local 16 16 | 1.4580 | 0.0643
+ladrillo local 24 1 | 0.0127 | 1.7500
+ladrillo local 24 24 | 1.4580 | 0.0097

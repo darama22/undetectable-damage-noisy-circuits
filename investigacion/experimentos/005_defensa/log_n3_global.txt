@@ -1,0 +1,2 @@
+semilla 11: base 0.4841  gratis 0.3222  mejor única (0.37387816701127263, '+ZZI')  (343s)
+semilla 12: base 0.6364  gratis 0.2665  mejor única (0.2664702759632296, '+ZZI')  (574s)

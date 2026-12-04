@@ -1,0 +1,5 @@
+triangulo_p1 global: simulación D_crudo/η = 0.1983, atajo = 0.1983
+triangulo_p1 local: simulación D_crudo/η = 0.3278, atajo = 0.3278
+camino4_p1 global: simulación D_crudo/η = 1.1782, atajo = 1.1782
+camino4_p1 local: simulación D_crudo/η = 1.4179, atajo = 1.4179
+máx diferencia: 3.6e-07

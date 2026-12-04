@@ -1,0 +1,26 @@
+(a) violaciones de la cota del Lema 2: 0 de 84
+(b) n ruido semilla tipo | amp(O_1) amp(O_8) | pureza ρ_1 ρ_8 | T_mu(1) T_mu(8)
+3 local 301 ladrillo | 0.381 1.458 | 1.000 0.163 | 0.283 0.330
+3 local 301 haar | 0.330 1.458 | 1.000 0.154 | 0.300 0.304
+3 local 302 ladrillo | 0.320 1.458 | 1.000 0.174 | 0.181 0.268
+3 local 302 haar | 0.342 1.458 | 1.000 0.157 | 0.228 0.246
+3 local 303 ladrillo | 0.296 1.458 | 1.000 0.162 | 0.218 0.288
+3 local 303 haar | 0.347 1.458 | 1.000 0.157 | 0.207 0.218
+3 amortiguamiento 301 ladrillo | 0.695 1.800 | 1.000 0.204 | 0.507 0.485
+3 amortiguamiento 301 haar | 0.619 1.800 | 1.000 0.244 | 0.516 0.737
+3 amortiguamiento 302 ladrillo | 0.780 1.800 | 1.000 0.198 | 0.406 0.401
+3 amortiguamiento 302 haar | 0.676 1.800 | 1.000 0.263 | 0.396 0.518
+3 amortiguamiento 303 ladrillo | 0.759 1.800 | 1.000 0.260 | 0.500 0.685
+3 amortiguamiento 303 haar | 0.723 1.800 | 1.000 0.218 | 0.380 0.491
+4 local 401 ladrillo | 0.167 1.312 | 1.000 0.080 | 0.095 0.202
+4 local 401 haar | 0.192 1.312 | 1.000 0.074 | 0.119 0.141
+4 local 402 ladrillo | 0.172 1.312 | 1.000 0.085 | 0.101 0.229
+4 local 402 haar | 0.183 1.312 | 1.000 0.075 | 0.100 0.138
+4 local 403 ladrillo | 0.211 1.312 | 1.000 0.080 | 0.116 0.195
+4 local 403 haar | 0.190 1.312 | 1.000 0.077 | 0.113 0.146
+4 amortiguamiento 401 ladrillo | 0.591 1.800 | 1.000 0.155 | 0.300 0.518
+4 amortiguamiento 401 haar | 0.501 1.800 | 1.000 0.117 | 0.285 0.430
+4 amortiguamiento 402 ladrillo | 0.511 1.800 | 1.000 0.134 | 0.267 0.457
+4 amortiguamiento 402 haar | 0.482 1.800 | 1.000 0.142 | 0.260 0.492
+4 amortiguamiento 403 ladrillo | 0.533 1.800 | 1.000 0.128 | 0.281 0.460
+4 amortiguamiento 403 haar | 0.510 1.800 | 1.000 0.129 | 0.325 0.469

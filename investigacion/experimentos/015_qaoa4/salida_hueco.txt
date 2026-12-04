@@ -1,0 +1,1 @@
+(3) ciclo4 p=1 heron k=3: mixto 1.9044 ['optimal_inaccurate', 'optimal_inaccurate']  general 1.9102  hueco 0.0058 (46 s)

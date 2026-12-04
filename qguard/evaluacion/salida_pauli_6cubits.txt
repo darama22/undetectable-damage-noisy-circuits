@@ -1,0 +1,4 @@
+n = 5 (sin ruido): 1023 Pauli en 0.3 s; 1 pasan; mejor XXXXX Δ = +0.000; blindaje: [] → peor Pauli 0.000 (0.3 s)
+n = 5 (Heron): 1023 Pauli en 2.6 s; 1 pasan; mejor XXXXX Δ = +0.000; blindaje: [] → peor Pauli 0.000 (2.6 s)
+n = 6 (sin ruido): 4095 Pauli en 5.4 s; 127 pasan; mejor IIIIIZ Δ = +0.000; blindaje: [] → peor Pauli 0.000 (5.4 s)
+n = 6 (Heron): 4095 Pauli en 39.3 s; 127 pasan; mejor IIIIIZ Δ = +0.000; blindaje: [] → peor Pauli 0.000 (39.3 s)

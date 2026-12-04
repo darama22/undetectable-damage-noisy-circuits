@@ -1,0 +1,5 @@
+sin términos cubiertos (sus compañeras forman parte del objetivo): 3/24
+violaciones 0/21; D/cota4: 0.18–0.81 (mediana 0.46); cota4/cota2: 0.77–1.05 (mediana 1.00)
+  ninguno: D/cota4 mediana 0.36; cota4 mediana 1.437; peor D mediana 0.449
+  t1t2: D/cota4 mediana 0.48; cota4 mediana 1.295; peor D mediana 0.661
+  local: D/cota4 mediana 0.46; cota4 mediana 1.319; peor D mediana 0.631
